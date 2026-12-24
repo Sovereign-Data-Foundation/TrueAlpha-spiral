@@ -2,6 +2,8 @@
 
 This repository, [Sovereign-Data-Foundation/TrueAlpha-spiral](https://github.com/Sovereign-Data-Foundation/TrueAlpha-spiral), is the chosen home for active TAS specifications, code, fixtures, and verification evidence. This document records consolidation status; a link or an imported document is not evidence that its implementation has been verified.
 
+For historical artifact recovery, use the [journey continuity ledger](./docs/recovery/journey-continuity-ledger.md). It separates reported, located, verified, missing, and superseded evidence so that a path, digest, screenshot, or shared name is not mistaken for recovered source.
+
 ## Where to find the work
 
 | Area | Canonical location | Status |
