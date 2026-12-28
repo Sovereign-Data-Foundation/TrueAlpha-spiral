@@ -8,6 +8,8 @@ deployed databases must use distinct, never-reused machine IDs.
 
 from __future__ import annotations
 
+from protected_execution import require_protected_execution
+
 import hashlib
 import json
 import sqlite3
@@ -243,6 +245,7 @@ class FinancialMachine:
         The CVP vector is committed to tokens/receipts but is not evidence that
         the provisioned escrow amounts came from that vector or an external gate.
         """
+        require_protected_execution()
         if not isinstance(allocations, (list, tuple)):
             raise TypeError("allocations must be a list or tuple")
         for item in allocations:
@@ -358,6 +361,7 @@ class FinancialMachine:
 
     def release(self, token: TribunalToken, signature: bytes) -> ReleaseResult:
         """Verify first, then atomically consume nonce, resolve and receipt."""
+        require_protected_execution()
         try:
             payload = tribunal_signing_payload(token)
             if (token.machine_id != self.machine_id or type(signature) is not bytes
@@ -421,3 +425,4 @@ class FinancialMachine:
             except BaseException:
                 db.rollback()
                 raise
+

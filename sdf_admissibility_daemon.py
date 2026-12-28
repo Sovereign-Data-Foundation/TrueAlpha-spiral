@@ -1,6 +1,8 @@
 """Authenticated SDF admissibility gate and evidence/state ledger contracts."""
 from __future__ import annotations
 
+from protected_execution import EXECUTION_FREEZE_REASON, require_protected_execution
+
 import hashlib
 import json
 import sqlite3
@@ -131,6 +133,8 @@ class SQLiteDecisionLedger:
     def append_decision_once(self, *, replay_key: str, authorization_hash: str, receipt_hash: str,
                              receipt: Mapping[str, Any], expected_state_parent_hash: str | None,
                              advances_state_lineage: bool) -> DurableAppendResult:
+        if advances_state_lineage:
+            require_protected_execution()
         payload = canonical_json(receipt).encode()
         with self._connect() as connection:
             try:
@@ -212,6 +216,8 @@ class AdmissibilityDaemon:
         CUTOFF means that durable append could not safely establish replay or
         state-lineage semantics; callers must not execute in that case.
         """
+        return self._persist_refusal(envelope, [EXECUTION_FREEZE_REASON])
+
         errors = self._envelope_errors(envelope)
         if errors:
             return self._persist_refusal(envelope, errors)
@@ -390,3 +396,4 @@ class AdmissibilityDaemon:
         message = b"SDF-RECEIPT-V1\0" + canonical_json(body).encode("utf-8")
         receipt = {**body, "attestation": dict(self.receipt_signer.sign(message))}
         return {**receipt, "receipt_hash": sha256_uri(receipt)}
+

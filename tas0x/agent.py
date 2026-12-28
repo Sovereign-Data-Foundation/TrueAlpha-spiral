@@ -14,6 +14,8 @@ merely because the model emitted it.
 
 from __future__ import annotations
 
+from protected_execution import require_protected_execution
+
 import copy
 import hashlib
 import json
@@ -307,6 +309,7 @@ class TAS0XAgent:
         on every later call. A new agent instance must be created only after an
         external reconciliation establishes the protected-state root.
         """
+        require_protected_execution()
 
         with self._lock:
             if self._halted_reason is not None:
@@ -535,6 +538,7 @@ class TAS0XAgent:
         arguments: Mapping[str, Any],
         expected_root: str,
     ) -> str:
+        require_protected_execution()
         observed_before = self._safe_read_state_root()
         if observed_before is None:
             raise CommitIndeterminate("state_unreadable_before_commit")
@@ -669,3 +673,4 @@ class TAS0XAgent:
                     {"terminal_hash": terminal_hash, "error": type(exc).__name__}
                 )
         return terminal_hash
+

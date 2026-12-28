@@ -1,0 +1,11 @@
+{
+  "schema": "tas.canonical-freeze.v1",
+  "repository": "Sovereign-Data-Foundation/TrueAlpha-spiral",
+  "base_branch": "main",
+  "base_commit": "fee06ae6782e648c4035311f137a18fac5b3bd9c",
+  "parent_commit": "3b24abf61a5baa9ddcb24178ce0d997d38ffbf76",
+  "reconciled": false,
+  "protected_execution": "FROZEN",
+  "automated_pr_creation": "FROZEN",
+  "hosted_jules_schedule": "NOT_INSPECTED_OR_DISABLED"
+}

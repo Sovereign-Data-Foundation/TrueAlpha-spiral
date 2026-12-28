@@ -1,0 +1,1170 @@
+{
+  "assurance": "GITHUB_API_READBACK_NOT_SIGNED_RUNTIME_RECEIPTS",
+  "closures": [
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 118,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/118",
+      "head_sha": "a794ff10013b1a984dbc227c4a1601b507012b23",
+      "base_sha": "5244ffd244ae895a5e97ef283b3d9bb8d909cfeb",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 106,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/106",
+      "head_sha": "25515f85b3292e284acf4e484c71940dfe94c067",
+      "base_sha": "dac301ab57dfaa97ca4659bfe6f9759dcc0bb1ce",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 112,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/112",
+      "head_sha": "1ac1d8b55668c183a79e947a8b1d11902c98c5ce",
+      "base_sha": "5244ffd244ae895a5e97ef283b3d9bb8d909cfeb",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 127,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/127",
+      "head_sha": "bd71427b2331732955165fdb6eb0d6bc8b775384",
+      "base_sha": "23d25f93f0988cba5556e2104abfb1062014ba3a",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 117,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/117",
+      "head_sha": "5ee0fa52a8dbba9649cd99a96cc719099bf22054",
+      "base_sha": "5244ffd244ae895a5e97ef283b3d9bb8d909cfeb",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 179,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/179",
+      "head_sha": "2c31db23e55086169f2a5cf97d079c559949f479",
+      "base_sha": "28e93e7d43b5f8cf857f9b2acf61087bd7f37178",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 114,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/114",
+      "head_sha": "5f7dcefe029bfdae6921b104b590f892c3dec088",
+      "base_sha": "5244ffd244ae895a5e97ef283b3d9bb8d909cfeb",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 111,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/111",
+      "head_sha": "2cd357983eda0713114d5720a8809991913f66dc",
+      "base_sha": "5244ffd244ae895a5e97ef283b3d9bb8d909cfeb",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "Sovereign-Data-Foundation/gemini-cli",
+      "number": 31,
+      "url": "https://github.com/Sovereign-Data-Foundation/gemini-cli/pull/31",
+      "head_sha": "33d6fd24c4093dbfa37054ebf42fe49d4f4c2ea1",
+      "base_sha": "2a288be6813d2bb1c25911f54e88068cfd7fe8b4",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 113,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/113",
+      "head_sha": "05248dd92c7c8666deeb0123eded1f3f5fb88ddf",
+      "base_sha": "5244ffd244ae895a5e97ef283b3d9bb8d909cfeb",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 389,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/389",
+      "head_sha": "90285c7e64bf210d3258956374b0af4511dc4ee9",
+      "base_sha": "1d1e41ffbd3b399c6390753070fecb4d6195008f",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 178,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/178",
+      "head_sha": "c108945f1688f2308b2d57a900980eb6839f6109",
+      "base_sha": "28e93e7d43b5f8cf857f9b2acf61087bd7f37178",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 115,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/115",
+      "head_sha": "36dbfc61189e279703a8d484a408b5e333e29000",
+      "base_sha": "5244ffd244ae895a5e97ef283b3d9bb8d909cfeb",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 271,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/271",
+      "head_sha": "8ad3acf29f34e1c41117d4ac89f3a0d6c8ed5f36",
+      "base_sha": "140cdc1d935fb09694d3acc5e12ffb259d419278",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/3a7bd3e2360f7c3b7436f8d7c1b92eb4e3e53d54a17d3f5eae17eb4a69b1f04d-truealpha-spiral.py",
+      "number": 8,
+      "url": "https://github.com/TrueAlpha-spiral/3a7bd3e2360f7c3b7436f8d7c1b92eb4e3e53d54a17d3f5eae17eb4a69b1f04d-truealpha-spiral.py/pull/8",
+      "head_sha": "e2ab30dc294de3c6083f894f44ad372298ec4963",
+      "base_sha": "6c493b18b52e596f59a5b0e8dbdf474e127adfb0",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 391,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/391",
+      "head_sha": "fb94861d4e45398f47a33ffe446a5824e225ae4e",
+      "base_sha": "0eb6dbad55652b9e5b3aec8ee55ad1701aca59c8",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 185,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/185",
+      "head_sha": "733a6351f4df584dd485dda3462d72ecfd1cd7d3",
+      "base_sha": "477572caad22cd53eb625e133fa03ec254677300",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 388,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/388",
+      "head_sha": "81452e9ca255e9c6aa612dc84c7f0b342824b249",
+      "base_sha": "1d1e41ffbd3b399c6390753070fecb4d6195008f",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 387,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/387",
+      "head_sha": "8d5c020607b3a247c938585610b934ba4054d6c7",
+      "base_sha": "1d1e41ffbd3b399c6390753070fecb4d6195008f",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 184,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/184",
+      "head_sha": "867b3513d5dc15b5e5a3d4ab5c65d67fed15d1c1",
+      "base_sha": "477572caad22cd53eb625e133fa03ec254677300",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 393,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/393",
+      "head_sha": "8dbb862d023c07e679c0c91c5a723f3621737fb8",
+      "base_sha": "0eb6dbad55652b9e5b3aec8ee55ad1701aca59c8",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 181,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/181",
+      "head_sha": "b747497692883ebe36687322c3fe0ec88c6d4825",
+      "base_sha": "28e93e7d43b5f8cf857f9b2acf61087bd7f37178",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 194,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/194",
+      "head_sha": "219178571e293db5d59a643ba13868c6a865eee4",
+      "base_sha": "7a44ee7b90bb423ef2f9d9d8e02be19e3189b19f",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 401,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/401",
+      "head_sha": "418b8da58feb58bf53cd53423751c77d42ad6e55",
+      "base_sha": "98a1cd79b2dc8539870bae0ba7efe60f5f1510e6",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 182,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/182",
+      "head_sha": "c415f00cf9d925c843707104e761266e0c8ceb24",
+      "base_sha": "28e93e7d43b5f8cf857f9b2acf61087bd7f37178",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 392,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/392",
+      "head_sha": "386e55ec721a62eb3ea8f1f515735f4d757fee8b",
+      "base_sha": "0eb6dbad55652b9e5b3aec8ee55ad1701aca59c8",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 188,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/188",
+      "head_sha": "4ff5a4879c7659956d5025c1ace823c0336b1498",
+      "base_sha": "7a44ee7b90bb423ef2f9d9d8e02be19e3189b19f",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 191,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/191",
+      "head_sha": "d32c67fa71172e34ac51f1836c990846a98a07b5",
+      "base_sha": "7a44ee7b90bb423ef2f9d9d8e02be19e3189b19f",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 394,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/394",
+      "head_sha": "471eda99255635de562e3bed36a20f2623322691",
+      "base_sha": "0eb6dbad55652b9e5b3aec8ee55ad1701aca59c8",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 180,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/180",
+      "head_sha": "01383f21b67e9092d37b898e9df811f561ac7973",
+      "base_sha": "28e93e7d43b5f8cf857f9b2acf61087bd7f37178",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 417,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/417",
+      "head_sha": "19ddb932d8b2257cfe9d992633c2a76deedc9218",
+      "base_sha": "55807a24ac5ac9e1f5764494a850474a6a834854",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 204,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/204",
+      "head_sha": "204ac3c147ddcd10e020fb52168666fdc75d8637",
+      "base_sha": "205273d395c012bcff16b3cf2d99859e14e9da01",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 196,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/196",
+      "head_sha": "022323ef84d3c7189ccde1a4bab314283ec1fe18",
+      "base_sha": "7a44ee7b90bb423ef2f9d9d8e02be19e3189b19f",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 418,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/418",
+      "head_sha": "f4d031bc6b239ea8683841f9c68fa955b689b432",
+      "base_sha": "55807a24ac5ac9e1f5764494a850474a6a834854",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 202,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/202",
+      "head_sha": "453712147c30a88210cf275a701bf347392e2430",
+      "base_sha": "205273d395c012bcff16b3cf2d99859e14e9da01",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 197,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/197",
+      "head_sha": "61654d20adb740bdaa1c10d597f1fabbc6b087e5",
+      "base_sha": "7a44ee7b90bb423ef2f9d9d8e02be19e3189b19f",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 192,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/192",
+      "head_sha": "16063e20fb8e273d880f79fda39d60c97b077306",
+      "base_sha": "7a44ee7b90bb423ef2f9d9d8e02be19e3189b19f",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 416,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/416",
+      "head_sha": "3001a818b8b1ee801616ebae9e2f963f6b2ff5f5",
+      "base_sha": "55807a24ac5ac9e1f5764494a850474a6a834854",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 198,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/198",
+      "head_sha": "aaa3ebf53ad30468ec80f01df2d42458fba7c9e2",
+      "base_sha": "7a44ee7b90bb423ef2f9d9d8e02be19e3189b19f",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 419,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/419",
+      "head_sha": "6c4dcbb2d1a81b69cc5a9282fda54e41b941fc18",
+      "base_sha": "55807a24ac5ac9e1f5764494a850474a6a834854",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 203,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/203",
+      "head_sha": "d35a697d8bd2362b97d59cca238e7f2ee5e3c3ee",
+      "base_sha": "205273d395c012bcff16b3cf2d99859e14e9da01",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 193,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/193",
+      "head_sha": "233f85f88416664b4866d13534ef6e59cbd81d70",
+      "base_sha": "7a44ee7b90bb423ef2f9d9d8e02be19e3189b19f",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 189,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/189",
+      "head_sha": "3490d5b4bf94668c8f271338fabe16be91c79755",
+      "base_sha": "7a44ee7b90bb423ef2f9d9d8e02be19e3189b19f",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 195,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/195",
+      "head_sha": "ca6c099f96e1fe2f9d22075a00b637ff779cee4f",
+      "base_sha": "7a44ee7b90bb423ef2f9d9d8e02be19e3189b19f",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 190,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/190",
+      "head_sha": "ee02c8042a2cd3e99d60373a25a2ea6976fb247e",
+      "base_sha": "7a44ee7b90bb423ef2f9d9d8e02be19e3189b19f",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 205,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/205",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 424,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/424",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 214,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/214",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 420,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/420",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 426,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/426",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 210,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/210",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 421,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/421",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 207,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/207",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 430,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/430",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 212,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/212",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 206,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/206",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 422,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/422",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 209,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/209",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 425,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/425",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 427,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/427",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 130,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/130",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 32,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/32",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 299,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/299",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 297,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/297",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 428,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/428",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 132,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/132",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 208,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/208",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 216,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/216",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 213,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/213",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 320,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/320",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 129,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/129",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 139,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/139",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 140,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/140",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 141,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/141",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 302,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/302",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 136,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/136",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 350,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/350",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 345,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/345",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 332,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/332",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 347,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/347",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 315,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/315",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 153,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/153",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 349,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/349",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 348,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/348",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 330,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/330",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 150,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/150",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 149,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/149",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 333,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/333",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 138,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/138",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 152,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/152",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 351,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/351",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 158,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/158",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 335,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/335",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 352,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/352",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 155,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/155",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 156,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/156",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 356,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/356",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 361,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/361",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 146,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/146",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 366,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/366",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 144,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/144",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 148,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/148",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 164,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/164",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 162,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/162",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 359,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/359",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 159,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/159",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 176,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/176",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 161,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/161",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 375,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/375",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 154,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/154",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 370,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/370",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 157,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/157",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 170,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/170",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 369,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/369",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 163,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/163",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 160,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/160",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 373,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/373",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 374,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/374",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 372,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/372",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 371,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/371",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 169,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/169",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 381,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/381",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 167,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/167",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 173,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/173",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 168,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/168",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 175,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/175",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 368,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/368",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 171,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/171",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 431,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/431",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 166,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/166",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/docs",
+      "number": 217,
+      "url": "https://github.com/TrueAlpha-spiral/docs/pull/217",
+      "reason": "NO_CONTENT_DELTA",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "Sovereign-Data-Foundation/gemini-cli",
+      "number": 85,
+      "url": "https://github.com/Sovereign-Data-Foundation/gemini-cli/pull/85",
+      "reason": "ALREADY_PRESENT_IN_TARGET_MAIN",
+      "target_sha": "9d83769713ad06fedd72131886665201148d8be5",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 325,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/325",
+      "reason": "ALREADY_PRESENT_IN_TARGET_MAIN",
+      "target_sha": "3b24abf61a5baa9ddcb24178ce0d997d38ffbf76",
+      "ok": true,
+      "state": "closed"
+    },
+    {
+      "repo": "TrueAlpha-spiral/TrueAlpha-spiral",
+      "number": 329,
+      "url": "https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/329",
+      "reason": "ALREADY_PRESENT_IN_TARGET_MAIN",
+      "target_sha": "3b24abf61a5baa9ddcb24178ce0d997d38ffbf76",
+      "ok": true,
+      "state": "closed"
+    }
+  ]
+}
