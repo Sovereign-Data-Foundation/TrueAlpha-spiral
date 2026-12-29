@@ -40,3 +40,7 @@ Compare the source digest and all ten axiom reports with the saved output. Expec
 ## Assurance boundary
 
 This standalone model shares the SISU.Reaction namespace with [the settlement model](Reaction.lean). It does not connect the two transition relations. Gate and evidence checks are supplied assumptions. The model leaves the undetermined event without a transition and records only the anchor on refusal. Runtime witness authenticity, durable receipts, concurrent dispatch, external exactly-once effects and correspondence with deployed code remain unverified.
+
+## Python replay and Lean conformance
+
+Run `sh SISU/Conformance/Lifecycle/run.sh` from the repository root. The [replay guide](Conformance/Lifecycle/README.md) covers 16 shared scenarios and seven Python schema failures. A valid history can end halted. Neither replay validity nor a settled history grants execution authority. See the [local run transcript](Conformance/Lifecycle/results.txt).

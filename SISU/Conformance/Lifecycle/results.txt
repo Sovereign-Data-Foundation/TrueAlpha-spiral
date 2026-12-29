@@ -1,0 +1,32 @@
+Python 3.12.16
+Lean (version 4.11.0, x86_64-unknown-linux-gnu, commit ec3042d94bd1, Release)
+7ccfdac19e15f56b8540830157129fa01298e7aa89781fe2e8f8b5bd044fd76e  AccountableLifecycle.lean
+49b1519048d535ffdb6faa65a3afca00edeb88e6f931d92d311cf4d8b67fbc10  accountable_lifecycle_checker.py
+e249d70ed7a9e316bc93069e51b7571d0f2be515912b04fc25f1a846b069ff3b  vectors.json
+9464991279d1665c05ebd6f023e36f581781e3a6b321fd0729d1ffe64462df4b  check.py
+test_boundaries (__main__.Tests.test_boundaries) ... ok
+test_vectors (__main__.Tests.test_vectors) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.003s
+
+OK
+test_boundaries (check.Tests.test_boundaries) ... ok
+test_vectors (check.Tests.test_vectors) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.001s
+
+OK
+0ce74c9162633c2531062cf8d5ec5e410026f27f10254948e2bca8238621dd30  Vectors.lean
+'SISU.Reaction.oneAdmissionOneConsequence_init' does not depend on any axioms
+'SISU.Reaction.accountableStep_preserves_invariant' does not depend on any axioms
+'SISU.Reaction.accountableReach_preserves_invariant' does not depend on any axioms
+'SISU.Reaction.admission_before_append' does not depend on any axioms
+'SISU.Reaction.complete_requires_unique_prior_unconsumed_admit' does not depend on any axioms
+'SISU.Reaction.event_guard' does not depend on any axioms
+'SISU.Reaction.no_duplicate_admission' does not depend on any axioms
+'SISU.Reaction.no_second_completion' does not depend on any axioms
+'SISU.Reaction.no_wrong_recovery' does not depend on any axioms
+'SISU.Reaction.no_completion_while_halted' does not depend on any axioms
+PASS including generated Lean examples
