@@ -1,4 +1,5 @@
 """Generate Lean propositions from the same typed examples used for Python."""
+from dataclasses import asdict
 import json
 import unittest
 from pathlib import Path
@@ -18,10 +19,29 @@ class Tests(unittest.TestCase):
                 if v['error']:
                     self.assertEqual(result.refusal.code,v['error'])
                     self.assertEqual(result.refusal.index,len(v['events'])-1)
-                self.assertEqual(len(result.state.lineage),len(v['events'])-bool(v['error']))
+                expected = v['events'][:-1] if v['error'] else v['events']
+                actual = [
+                    {key: value for key, value in asdict(event).items() if value is not None}
+                    for event in result.state.lineage
+                ]
+                self.assertEqual(actual, expected)
                 self.assertEqual(result.state.halt,v['halt'])
                 self.assertEqual({a:r.phase.value for a,r in result.state.phases.items()},v['phases'])
                 self.assertEqual(result.settled,result.ok and all(p=='consumed' for p in v['phases'].values()))
+
+    def test_nonstandard_constants_reject_whole_document(self):
+        for token in ('NaN', 'Infinity', '-Infinity'):
+            with self.subTest(token=token):
+                calls = []
+                text = '[{"kind":"refuse","anchor":"X"},' + token + ']'
+                result = verify_json(text, calls.append, comp, rec)
+                self.assertFalse(result.ok)
+                self.assertEqual(result.refusal.code, "INVALID_JSON")
+                self.assertEqual(result.refusal.index, 0)
+                self.assertEqual(result.state.lineage, ())
+                self.assertEqual(dict(result.state.phases), {})
+                self.assertIsNone(result.state.halt)
+                self.assertEqual(calls, [])
 
     def test_boundaries(self):
         events=vectors[5]['events']

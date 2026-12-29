@@ -1,21 +1,23 @@
 Python 3.12.16
 Lean (version 4.11.0, x86_64-unknown-linux-gnu, commit ec3042d94bd1, Release)
 7ccfdac19e15f56b8540830157129fa01298e7aa89781fe2e8f8b5bd044fd76e  AccountableLifecycle.lean
-49b1519048d535ffdb6faa65a3afca00edeb88e6f931d92d311cf4d8b67fbc10  accountable_lifecycle_checker.py
+763c912bd99701ccf3ec45e5e1b0803b944ddadcbc9755ddb7f7a4cc44667437  accountable_lifecycle_checker.py
 e249d70ed7a9e316bc93069e51b7571d0f2be515912b04fc25f1a846b069ff3b  vectors.json
-9464991279d1665c05ebd6f023e36f581781e3a6b321fd0729d1ffe64462df4b  check.py
+3f4bf6f2b90805826305c4d03df9aade00184f639ff553aa923d92b527a4ebe2  check.py
 test_boundaries (__main__.Tests.test_boundaries) ... ok
+test_nonstandard_constants_reject_whole_document (__main__.Tests.test_nonstandard_constants_reject_whole_document) ... ok
 test_vectors (__main__.Tests.test_vectors) ... ok
 
 ----------------------------------------------------------------------
-Ran 2 tests in 0.003s
+Ran 3 tests in 0.009s
 
 OK
 test_boundaries (check.Tests.test_boundaries) ... ok
+test_nonstandard_constants_reject_whole_document (check.Tests.test_nonstandard_constants_reject_whole_document) ... ok
 test_vectors (check.Tests.test_vectors) ... ok
 
 ----------------------------------------------------------------------
-Ran 2 tests in 0.001s
+Ran 3 tests in 0.002s
 
 OK
 0ce74c9162633c2531062cf8d5ec5e410026f27f10254948e2bca8238621dd30  Vectors.lean

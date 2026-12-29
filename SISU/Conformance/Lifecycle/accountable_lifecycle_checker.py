@@ -187,13 +187,16 @@ def verify_log(raw_events, admit_gate, valid_completion, valid_recovery):
 
 
 def verify_json(text, admit_gate, valid_completion, valid_recovery):
+    def reject_constant(token):
+        raise ValueError(f"invalid JSON constant: {token}")
+
     def unique(pairs):
         obj = dict(pairs)
         if len(obj) != len(pairs):
             raise ValueError("duplicate JSON key")
         return obj
     try:
-        data = json.loads(text, object_pairs_hook=unique)
+        data = json.loads(text, object_pairs_hook=unique, parse_constant=reject_constant)
     except (ValueError, TypeError, RecursionError) as exc:
         return ReplayResult(False, AccountableState(), Refusal(0, None, "INVALID_JSON", str(exc)))
     return verify_log(data, admit_gate, valid_completion, valid_recovery)
