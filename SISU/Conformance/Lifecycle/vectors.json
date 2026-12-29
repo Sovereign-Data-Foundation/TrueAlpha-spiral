@@ -1,0 +1,494 @@
+[
+  {
+    "name": "duplicate admission",
+    "events": [
+      {
+        "kind": "admit",
+        "anchor": "A",
+        "gate": "gate-1"
+      },
+      {
+        "kind": "admit",
+        "anchor": "A",
+        "gate": "gate-1"
+      }
+    ],
+    "error": "DUPLICATE_OR_REUSED_ANCHOR",
+    "halt": null,
+    "phases": {
+      "A": "admitted"
+    },
+    "wire": false
+  },
+  {
+    "name": "duplicate completion",
+    "events": [
+      {
+        "kind": "admit",
+        "anchor": "A",
+        "gate": "gate-1"
+      },
+      {
+        "kind": "complete",
+        "anchor": "A",
+        "witness": "wit:A:gate-1"
+      },
+      {
+        "kind": "complete",
+        "anchor": "A",
+        "witness": "wit:A:gate-1"
+      }
+    ],
+    "error": "NOT_ADMITTED",
+    "halt": null,
+    "phases": {
+      "A": "consumed"
+    },
+    "wire": false
+  },
+  {
+    "name": "wrong recovery",
+    "events": [
+      {
+        "kind": "admit",
+        "anchor": "A",
+        "gate": "gate-1"
+      },
+      {
+        "kind": "admit",
+        "anchor": "B",
+        "gate": "gate-1"
+      },
+      {
+        "kind": "uncertain",
+        "anchor": "A"
+      },
+      {
+        "kind": "recovery",
+        "anchor": "B",
+        "observed": "obs:B:gate-1"
+      }
+    ],
+    "error": "WRONG_HALT_ANCHOR",
+    "halt": "A",
+    "phases": {
+      "A": "uncertain",
+      "B": "admitted"
+    },
+    "wire": false
+  },
+  {
+    "name": "halted completion",
+    "events": [
+      {
+        "kind": "admit",
+        "anchor": "A",
+        "gate": "gate-1"
+      },
+      {
+        "kind": "uncertain",
+        "anchor": "A"
+      },
+      {
+        "kind": "complete",
+        "anchor": "A",
+        "witness": "wit:A:gate-1"
+      }
+    ],
+    "error": "HALTED",
+    "halt": "A",
+    "phases": {
+      "A": "uncertain"
+    },
+    "wire": false
+  },
+  {
+    "name": "recovery",
+    "events": [
+      {
+        "kind": "admit",
+        "anchor": "A",
+        "gate": "gate-1"
+      },
+      {
+        "kind": "uncertain",
+        "anchor": "A"
+      },
+      {
+        "kind": "recovery",
+        "anchor": "A",
+        "observed": "obs:A:gate-1"
+      }
+    ],
+    "error": null,
+    "halt": null,
+    "phases": {
+      "A": "consumed"
+    },
+    "wire": false
+  },
+  {
+    "name": "completion",
+    "events": [
+      {
+        "kind": "admit",
+        "anchor": "A",
+        "gate": "gate-1"
+      },
+      {
+        "kind": "complete",
+        "anchor": "A",
+        "witness": "wit:A:gate-1"
+      }
+    ],
+    "error": null,
+    "halt": null,
+    "phases": {
+      "A": "consumed"
+    },
+    "wire": false
+  },
+  {
+    "name": "pending",
+    "events": [
+      {
+        "kind": "admit",
+        "anchor": "A",
+        "gate": "gate-1"
+      }
+    ],
+    "error": null,
+    "halt": null,
+    "phases": {
+      "A": "admitted"
+    },
+    "wire": false
+  },
+  {
+    "name": "halted prefix",
+    "events": [
+      {
+        "kind": "admit",
+        "anchor": "A",
+        "gate": "gate-1"
+      },
+      {
+        "kind": "uncertain",
+        "anchor": "A"
+      }
+    ],
+    "error": null,
+    "halt": "A",
+    "phases": {
+      "A": "uncertain"
+    },
+    "wire": false
+  },
+  {
+    "name": "refusal during halt",
+    "events": [
+      {
+        "kind": "admit",
+        "anchor": "A",
+        "gate": "gate-1"
+      },
+      {
+        "kind": "uncertain",
+        "anchor": "A"
+      },
+      {
+        "kind": "refuse",
+        "anchor": "X"
+      }
+    ],
+    "error": null,
+    "halt": "A",
+    "phases": {
+      "A": "uncertain"
+    },
+    "wire": false
+  },
+  {
+    "name": "invalid witness",
+    "events": [
+      {
+        "kind": "admit",
+        "anchor": "A",
+        "gate": "gate-1"
+      },
+      {
+        "kind": "complete",
+        "anchor": "A",
+        "witness": "bad"
+      }
+    ],
+    "error": "INVALID_COMPLETION_WITNESS",
+    "halt": null,
+    "phases": {
+      "A": "admitted"
+    },
+    "wire": false
+  },
+  {
+    "name": "invalid observation",
+    "events": [
+      {
+        "kind": "admit",
+        "anchor": "A",
+        "gate": "gate-1"
+      },
+      {
+        "kind": "uncertain",
+        "anchor": "A"
+      },
+      {
+        "kind": "recovery",
+        "anchor": "A",
+        "observed": "bad"
+      }
+    ],
+    "error": "INVALID_RECOVERY_WITNESS",
+    "halt": "A",
+    "phases": {
+      "A": "uncertain"
+    },
+    "wire": false
+  },
+  {
+    "name": "wrong gate",
+    "events": [
+      {
+        "kind": "admit",
+        "anchor": "A",
+        "gate": "bad"
+      }
+    ],
+    "error": "GATE_MISMATCH",
+    "halt": null,
+    "phases": {},
+    "wire": false
+  },
+  {
+    "name": "false refusal",
+    "events": [
+      {
+        "kind": "refuse",
+        "anchor": "A"
+      }
+    ],
+    "error": "UNEXPECTED_REFUSE",
+    "halt": null,
+    "phases": {},
+    "wire": false
+  },
+  {
+    "name": "reuse after recovery",
+    "events": [
+      {
+        "kind": "admit",
+        "anchor": "A",
+        "gate": "gate-1"
+      },
+      {
+        "kind": "uncertain",
+        "anchor": "A"
+      },
+      {
+        "kind": "recovery",
+        "anchor": "A",
+        "observed": "obs:A:gate-1"
+      },
+      {
+        "kind": "admit",
+        "anchor": "A",
+        "gate": "gate-1"
+      }
+    ],
+    "error": "DUPLICATE_OR_REUSED_ANCHOR",
+    "halt": null,
+    "phases": {
+      "A": "consumed"
+    },
+    "wire": false
+  },
+  {
+    "name": "halted admission",
+    "events": [
+      {
+        "kind": "admit",
+        "anchor": "A",
+        "gate": "gate-1"
+      },
+      {
+        "kind": "uncertain",
+        "anchor": "A"
+      },
+      {
+        "kind": "admit",
+        "anchor": "B",
+        "gate": "gate-1"
+      }
+    ],
+    "error": "HALTED",
+    "halt": "A",
+    "phases": {
+      "A": "uncertain"
+    },
+    "wire": false
+  },
+  {
+    "name": "no admission",
+    "events": [
+      {
+        "kind": "uncertain",
+        "anchor": "A"
+      }
+    ],
+    "error": "NOT_ADMITTED",
+    "halt": null,
+    "phases": {},
+    "wire": false
+  },
+  {
+    "name": "schema 0",
+    "events": [
+      {
+        "kind": "admit",
+        "anchor": "A",
+        "gate": "gate-1"
+      },
+      {}
+    ],
+    "error": "MALFORMED_EVENT",
+    "halt": null,
+    "phases": {
+      "A": "admitted"
+    },
+    "wire": true
+  },
+  {
+    "name": "schema 1",
+    "events": [
+      {
+        "kind": "admit",
+        "anchor": "A",
+        "gate": "gate-1"
+      },
+      {
+        "kind": "admit",
+        "anchor": "A",
+        "gate": "gate-1",
+        "extra": true
+      }
+    ],
+    "error": "MALFORMED_EVENT",
+    "halt": null,
+    "phases": {
+      "A": "admitted"
+    },
+    "wire": true
+  },
+  {
+    "name": "schema 2",
+    "events": [
+      {
+        "kind": "admit",
+        "anchor": "A",
+        "gate": "gate-1"
+      },
+      {
+        "kind": "complete",
+        "anchor": "A",
+        "witness": true
+      }
+    ],
+    "error": "MALFORMED_EVENT",
+    "halt": null,
+    "phases": {
+      "A": "admitted"
+    },
+    "wire": true
+  },
+  {
+    "name": "schema 3",
+    "events": [
+      {
+        "kind": "admit",
+        "anchor": "A",
+        "gate": "gate-1"
+      },
+      {
+        "kind": "admit",
+        "anchor": 1,
+        "gate": "gate-1"
+      }
+    ],
+    "error": "MALFORMED_EVENT",
+    "halt": null,
+    "phases": {
+      "A": "admitted"
+    },
+    "wire": true
+  },
+  {
+    "name": "schema 4",
+    "events": [
+      {
+        "kind": "admit",
+        "anchor": "A",
+        "gate": "gate-1"
+      },
+      {
+        "kind": "undetermined",
+        "anchor": "A"
+      }
+    ],
+    "error": "MALFORMED_EVENT",
+    "halt": null,
+    "phases": {
+      "A": "admitted"
+    },
+    "wire": true
+  },
+  {
+    "name": "schema 5",
+    "events": [
+      {
+        "kind": "admit",
+        "anchor": "A",
+        "gate": "gate-1"
+      },
+      {
+        "kind": "complete",
+        "anchor": "A"
+      }
+    ],
+    "error": "MALFORMED_EVENT",
+    "halt": null,
+    "phases": {
+      "A": "admitted"
+    },
+    "wire": true
+  },
+  {
+    "name": "schema 6",
+    "events": [
+      {
+        "kind": "admit",
+        "anchor": "A",
+        "gate": "gate-1"
+      },
+      {
+        "kind": "complete",
+        "anchor": "A",
+        "witness": ""
+      }
+    ],
+    "error": "MALFORMED_EVENT",
+    "halt": null,
+    "phases": {
+      "A": "admitted"
+    },
+    "wire": true
+  }
+]
