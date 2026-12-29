@@ -1,0 +1,13 @@
+Lean (version 4.11.0, x86_64-unknown-linux-gnu, commit ec3042d94bd1, Release)
+7ccfdac19e15f56b8540830157129fa01298e7aa89781fe2e8f8b5bd044fd76e  AccountableLifecycle.lean
+'SISU.Reaction.oneAdmissionOneConsequence_init' does not depend on any axioms
+'SISU.Reaction.accountableStep_preserves_invariant' does not depend on any axioms
+'SISU.Reaction.accountableReach_preserves_invariant' does not depend on any axioms
+'SISU.Reaction.admission_before_append' does not depend on any axioms
+'SISU.Reaction.complete_requires_unique_prior_unconsumed_admit' does not depend on any axioms
+'SISU.Reaction.event_guard' does not depend on any axioms
+'SISU.Reaction.no_duplicate_admission' does not depend on any axioms
+'SISU.Reaction.no_second_completion' does not depend on any axioms
+'SISU.Reaction.no_wrong_recovery' does not depend on any axioms
+'SISU.Reaction.no_completion_while_halted' does not depend on any axioms
+Lean exit code 0
