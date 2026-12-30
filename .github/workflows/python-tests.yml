@@ -15,6 +15,16 @@ jobs:
           python-version: '3.x'
       - name: Install dependencies
         run: pip install pytest==8.1.1 numpy==1.26.4 cryptography
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1.7.1
+        with:
+          auto-config: "false"
+          build: "false"
+          test: "false"
+          lint: "false"
+          use-mathlib-cache: "false"
+          use-github-cache: "false"
+      - name: Build accountable import replay
+        run: sh SISU/Conformance/AccountableImport/build.sh
       - name: Run tests
         run: PYTHONPATH=$(pwd)/tas_pythonetics/src:$(pwd)/tas-recursion-conversion:$(pwd) pytest -q
 # Nonce: 56328
