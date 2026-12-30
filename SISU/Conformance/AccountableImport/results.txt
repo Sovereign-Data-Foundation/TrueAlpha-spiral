@@ -1,0 +1,26 @@
+Lean (version 4.11.0, x86_64-unknown-linux-gnu, commit ec3042d94bd1, Release)
+'TAS.AccountableImport.init_invariant' does not depend on any axioms
+'TAS.AccountableImport.importStep_preserves_invariant' does not depend on any axioms
+'TAS.AccountableImport.reachable' does not depend on any axioms
+'TAS.AccountableImport.spent' does not depend on any axioms
+'TAS.AccountableImport.latch' does not depend on any axioms
+'TAS.AccountableImport.trace_lineage' does not depend on any axioms
+'TAS.AccountableImport.advance_iff' does not depend on any axioms
+'TAS.AccountableImport.reject_iff' does not depend on any axioms
+'TAS.AccountableImport.replay_iff' does not depend on any axioms
+'TAS.AccountableImport.first_failure' does not depend on any axioms
+'TAS.AccountableImport.advance' does not depend on any axioms
+Python 3.12.16
+test_all_two_anchor_prefixes (test_bridge.Bridge.test_all_two_anchor_prefixes) ... Compared 1070 one-step extensions of legal two-anchor prefixes
+ok
+test_first_failure (test_bridge.Bridge.test_first_failure) ... ok
+test_no_fallback (test_bridge.Bridge.test_no_fallback) ... ok
+test_tags_and_large_anchors (test_bridge.Bridge.test_tags_and_large_anchors) ... ok
+test_all_reasons (test_import.Tests.test_all_reasons) ... ok
+test_prefixes (test_import.Tests.test_prefixes) ... ok
+test_schema (test_import.Tests.test_schema) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 16.352s
+
+OK

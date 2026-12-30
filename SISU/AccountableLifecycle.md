@@ -40,3 +40,7 @@ Compare the source digest and all ten axiom reports with the saved output. Expec
 ## Assurance boundary
 
 This standalone model shares the SISU.Reaction namespace with [the settlement model](Reaction.lean). It does not connect the two transition relations. Gate and evidence checks are supplied assumptions. The model leaves the undetermined event without a transition and records only the anchor on refusal. Runtime witness authenticity, durable receipts, concurrent dispatch, external exactly-once effects and correspondence with deployed code remain unverified.
+
+## Related import model
+
+The [accountable import evidence record](Conformance/AccountableImport/PROGRESS.md) tracks terminal refusal, quarantine, reconciliation and verified replay. Import refusal consumes an existing admission. The two models have distinct event semantics.
