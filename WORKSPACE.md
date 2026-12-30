@@ -33,3 +33,8 @@ A single canonical workspace means new TAS work lands here by default. It does n
 ## Intake record for each later change
 
 Record: source repository and commit; original path and blob digest; destination path and commit; author/license; whether it is a draft, specification, code, test added, or test actually run; and any superseded or mirrored copy. Protected actions still require the repository's existing review and verification gates.
+
+
+## Containment and canonical-base freeze
+
+See [pinned base](./CANONICAL_BASE.json) and [containment status](./docs/assurance/containment-status.md). Reconciliation remains blocked; the containment profile deliberately stops protected effects. This is not integrated runtime verification. Automated PR creation must remain frozen; empty runs produce no-op records.

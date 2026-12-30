@@ -7,12 +7,15 @@ transaction must carry an Ed25519-signed receipt from the configured trust root.
 """
 from __future__ import annotations
 
+import copy
 import argparse
 import asyncio
 import json
 import os
 from pathlib import Path
 from typing import Any
+
+from protected_execution import EXECUTION_FREEZE_REASON
 
 from cryptography.exceptions import InvalidSignature
 from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PublicKey
@@ -33,8 +36,16 @@ class VerificationRuntime:
     def __init__(self, public_key: bytes) -> None:
         self.public_key = Ed25519PublicKey.from_public_bytes(public_key)
         self.lock = asyncio.Lock()
-        self.version = 0
-        self.state: dict[str, Any] = {"value": 0}
+        self._version = 0
+        self._state: dict[str, Any] = {"value": 0}
+
+    @property
+    def version(self) -> int:
+        return self._version
+
+    @property
+    def state(self) -> dict[str, Any]:
+        return copy.deepcopy(self._state)
 
     def verify_receipt(self, receipt: Any) -> tuple[bool, str]:
         if not isinstance(receipt, dict) or not RECEIPT_FIELDS.issubset(receipt):
@@ -61,6 +72,8 @@ class VerificationRuntime:
     async def dispatch(self, method: str, params: Any) -> tuple[dict[str, Any] | None, tuple[str, str] | None]:
         if not isinstance(params, dict):
             return None, ("ERR_INVALID_PARAMS", "params must be an object")
+        if method in {"benchmark.execute", "tx.submit_raw", "tx.commit"}:
+            return None, ("ERR_EXECUTION_FROZEN", EXECUTION_FREEZE_REASON)
         if method == "sdf.verify_receipt":
             valid, reason = self.verify_receipt(params.get("receipt"))
             return {"valid": valid, "reason": reason or None}, None
@@ -147,3 +160,4 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+

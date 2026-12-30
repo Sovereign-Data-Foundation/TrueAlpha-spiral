@@ -1,0 +1,3167 @@
+{
+  "status": "FROZEN_UNRECONCILED",
+  "canonical_repository": "Sovereign-Data-Foundation/TrueAlpha-spiral",
+  "canonical_base": "fee06ae6782e648c4035311f137a18fac5b3bd9c",
+  "parent_repository": "TrueAlpha-spiral/TrueAlpha-spiral",
+  "parent_head": "3b24abf61a5baa9ddcb24178ce0d997d38ffbf76",
+  "parent_unique_commits": 153,
+  "canonical_unique_commits": 100,
+  "changes": [
+    {
+      "path": ".github/workflows/blank.yml",
+      "canonical_blob": "a78444ac5a7cde081f564f4e412c1a723a697a1c",
+      "parent_blob": "be4ebeb0cd3e8a32c157bc3115822af77d8170bc",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": ".github/workflows/blank.yml.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "42059e90a1f23e7300aa76bdc62f0d724cd0051a",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": ".github/workflows/native 2.0.yml",
+      "canonical_blob": null,
+      "parent_blob": "2da999e9f7cfc6ae853faccf53a939270bc24cbc",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": ".github/workflows/native 2.0.yml.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "9a0d99efe50017b3035ce1032dffdc60f6b32f7a",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": ".github/workflows/python-tests.yml",
+      "canonical_blob": "b9951aebc5daeca3ea24ad207efac721bacd2bd9",
+      "parent_blob": "e7fb6a94336f04bad7b1a297b8322e8fa090b02e",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": ".github/workflows/python-tests.yml.tasmeta.json",
+      "canonical_blob": "b359ff391a371014a4a8ae130189599f45636589",
+      "parent_blob": "fd454a94ed84db9262483edc9c5569e291ae460f",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": ".github/workflows/tas_cross_lang_v0_8.yml",
+      "canonical_blob": "60d700320445f20cebf8fec4bbcae03badee715c",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": ".gitignore",
+      "canonical_blob": "6c56ff1bd9054f9e9a0147f85233c996b06536d7",
+      "parent_blob": "a098b06d97527df76f52b1ac467374ee4c6e0693",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": ".jules/sentinel.md",
+      "canonical_blob": "e6530619ea24967eda465706a54feffc0611f705",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": ".replit",
+      "canonical_blob": null,
+      "parent_blob": "c5433e3215ff0a29b6c6770a302c26852f7bd43b",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "AGENTS.md",
+      "canonical_blob": null,
+      "parent_blob": "db2133c66c455d6a9125a8c425fed7ffcff87523",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "AGENTS.md.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "4fdc694fdeae43162f7d756520caa849731ef98a",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "AI2_Infographic_B14.html.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "86449c7a8fea47f91e2bd34ee5094a1d1bb9f4c2",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "AI2_Infographic_Seal_B14.json.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "42c4e52abadc72699d0c91fbe470a5211ff2f00a",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "AI2_Infographic_Seal_B14.md.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "8166403da43c63ff9409319f2ad6b1faeefe4da0",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "API_REFERENCE.md",
+      "canonical_blob": "a54daf4ea6ea9b11037c0855c33b4fdb765f4922",
+      "parent_blob": "a2db751eb7ec22f47fe10e03fb81dd84ddc67730",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "API_REFERENCE.md.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "5bb48c5fd7306b0bef512c5b8d261215f3ea82a8",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "ATTESTATIONS/2026-03-16_PR58_FORMAL_UPDATE_ATTESTATION.md.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "4b151c537a1e2f79f0899330eb36db87da0a1a0f",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "ATTESTATIONS/2026-03-19_CYCLE3_CLOSURE_MEMO.md.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "34c7b453404d9cd14de0d52eb228367e0e09bbee",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "Cycle_3_Initialization.md.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "1c5da6ad0d8bfd25805ba0d92caef225358d4148",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "DAY_ONE_STEWARD_DIRECTIVE.md",
+      "canonical_blob": null,
+      "parent_blob": "47699873032a0c1c34e0646e730dfe7aa7760678",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "DAY_ONE_STEWARD_DIRECTIVE.md.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "9f2192f2512bf40695afaec1e3315677d722e3bc",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "DEPLOYMENT_LANGCHAIN.md.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "fc8a756d9612a2db7019fd0962930c2c837db9ff",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "Dockerfile",
+      "canonical_blob": "6852aba12d230fc14f578f5374c000b0140e6f9d",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "Fundamentals.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "8c180140153726d8f19cadabd0ee41fb95cf251f",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "IOC_CLAIM_MANIFEST.md",
+      "canonical_blob": "42aac726ec0c9d54fe23f0a506680eafd3f96dbb",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "LICENSE_RIDER.txt.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "19931c5c17b5e49cd906af09da2f19ed78c636aa",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "MANIFEST.sha256",
+      "canonical_blob": null,
+      "parent_blob": "3c7df9a6412c7b69361c4618d1961f7668e241a5",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "MANIFEST.sha256.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "1f7a4a513218ee2b572866db56f1880bae39e22d",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "PRESS_RELEASE.md",
+      "canonical_blob": "9535c41bd3f7ec1689c304c724e5ab619bdc4a7f",
+      "parent_blob": "6f17d679371faa153f468c4a853a016c5f8b9695",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "PRESS_RELEASE.md.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "702f1922356973cb4f584558d2ed2b126fb8ee3d",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "README.md",
+      "canonical_blob": "4b594e366b73b62813351c9577c0a6c5573a55a0",
+      "parent_blob": "9ed5abfdf7d1fbb7b521fe8d95071e3a666a3a82",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "README.md.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "7cbe278fbaf5d3d6cccdd517b1d1872a3b207e87",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "README_OAI_ICF.txt.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "e92889fd904b27ed9aa86362403b3fc2c65afd0f",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "ROADMAP.md",
+      "canonical_blob": null,
+      "parent_blob": "d2af128df4724de41f1eff3b478cb51e5754dd34",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "ROADMAP.md.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "5a9b50d60dff69156c6cc88612ac472a44620942",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "Refractal processing.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "012728b13e60a22a0474715c145617f326dcc03e",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "SECURITY.md.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "cb2b486e19c4bd109a05c0c56e6c0d92afd103d7",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "SIMULATED_COMMIT_HISTORY.md.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "690659755dc0e5fe9f46822fc0def1e7c69e115c",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "SISU/Conformance/Runner.lean",
+      "canonical_blob": "b93c19dfd6507f335bb4084c9fef3f92afd50937",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "SISU/Reaction.lean",
+      "canonical_blob": "3cbd2269299dc8ea9d675adceeb70ce69825b971",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "SPEC_ADMISSIBILITY_DAEMON_v0.1.md",
+      "canonical_blob": "ab888e4345056061542580ef2595667f3ea9c9ff",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "SovereignTracePacket_.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "031859bbb83da3423b495b8bdd265671b98eeb00",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "TAS_DNA_Deck.md.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "2dd9e95afcfc6a6d408681b85a9ced6b29b2c779",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "TAS_GENOME_ANCHOR.json.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "29faa8ee1bb7a8e2e882c4e47c80230f8d94edcf",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "TAS_HIDDEN_STATE_SPACES.md.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "dafebcb3c64eaf8961ab7128e5356c958833e44b",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "TAS_R1_DeepSeek.md.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "d2bab3c71eab430e2ca42036b66edc14f00cd18e",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "TrueAlpha-singularity.md",
+      "canonical_blob": "6697b5b41a1f3ef9ac19ee158ee592c30f28c4ec",
+      "parent_blob": "2c15ca663435f8d05b310862d723bb5df451a9b3",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "TrueAlpha-singularity.md.tasmeta.json",
+      "canonical_blob": "cb53ef2df929f14420ab12ae0ef2ee645e5b5a24",
+      "parent_blob": "413f45f2147dfef234bf655786247c80248efb47",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "WORKSPACE.md",
+      "canonical_blob": "b9271f022c7d0b7c74f839cf4066080bc6fb6b51",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "admission_gate.py",
+      "canonical_blob": "a22914e7af21214cf0f4a10e309c9b41c04e7606",
+      "parent_blob": "8207c8408650458defa90fed6da564623270b83e",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "admission_gate.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "31735d6dc7fe3ce93618158fce65466678181e0f",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "attached_assets/Pasted-Sovereign-Innovation-Global-Computational-Capability-Un_1784347737431.txt",
+      "canonical_blob": null,
+      "parent_blob": "4a97212a39b85ca4c1855539fcdd8f87f938f9eb",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "attached_assets/Pasted-Sovereign-Innovation-Global-Computational-Capability-Un_1784347737431.txt.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "bb8164018ec77c4cf5a2e00c1b6b846cf0cdd0d1",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "audits/vend-logs/EVT-20251219-DE-01.md.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "dd10d6e8c79b553096b7e177cf785bcdbd2620a6",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "bin/prod_runtime",
+      "canonical_blob": "e41f10bb0231e33be9a8dce6aa1d56106876981c",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "bin/runtime_adapter",
+      "canonical_blob": "2472b0d32870e5c55bc1414e4e6fba3966f75271",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "citation.bib.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "0a54695f1c5cff221093c11e566d0328b0e427ef",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "code_review.py",
+      "canonical_blob": "c08192c7b0d7a989890f2f6707c4cc5c49f74bcf",
+      "parent_blob": "6c693fa95d1831a5f3ef99578f373ffa6f9aff94",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "code_review.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "9d71630a2c375a15bc65e50f60de7bcffa9a9e28",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "codex_tas_runner.py",
+      "canonical_blob": "4f044d24dbd5799dba895d045c205f3aa88eb5bc",
+      "parent_blob": "e67966c0ab0ccd56a336b69db601f6628f03ceee",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "codex_tas_runner.py.tasmeta.json",
+      "canonical_blob": "ca92260dde8d2888b67970bcf1c2e6145355c976",
+      "parent_blob": "564aa2a5979e1b249966be4023d7956034949fea",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "collaboration.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "f5fadc8719652caac8c99aceab0ab81df30d750c",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "conformance-tests/error_codes_v1.json.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "d2e2d9233fcb72615816cfdbdf2779f5eafb53a2",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "conformance-tests/merkle/vectors_v1_sha256.json.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "ce44dd6bc3aac6b31f2c572723360448f7954a97",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "conformance-tests/signatures/vectors_v1_ed25519.json.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "4b36007c741cf70f6a8b791bb7e8dc8ec4a2629a",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "conftest.py",
+      "canonical_blob": null,
+      "parent_blob": "292626fae8b23287b3c8daad53cfac4dd7f0e7a5",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "conftest.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "1c40f64d440d873852df4f2921002bc98ff17745",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "context_snapshot.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "f88c248960d97a103127608dbbcd854e905e44f5",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/__init__.py",
+      "canonical_blob": "505707b38399acf82a925ffc1bbf8cbc6e5fa726",
+      "parent_blob": "d3b0640a4fc247a3c7186aa9729b7bd1a549db3b",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/__init__.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "4e3ac195145467314ecc2784b60716e6ad375d3c",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/authority/__init__.py",
+      "canonical_blob": null,
+      "parent_blob": "013f70a6a85742193576a8525acdee0c1dceaf62",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/authority/__init__.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "d0ff56df6c90da30a610ac54063c5038312b6146",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/authority/authority_snapshot.py",
+      "canonical_blob": null,
+      "parent_blob": "e80502e965cffe5c1ac6e8a03402e8781e59bf12",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/authority/authority_snapshot.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "4080bbd72e7b366208f7a787edfcf85033be5fb7",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/authority/capability.py",
+      "canonical_blob": null,
+      "parent_blob": "480cb43edccbff0b8dfbb09af8fe48d05c13f1dd",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/authority/capability.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "0650d0c8ebfbe323840cfe06e7702eabb55e5acd",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/corpus_migration.py",
+      "canonical_blob": null,
+      "parent_blob": "db8045b429b8d10c7ab86b5ab98894d61739effd",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/corpus_migration.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "f23eba9faa3bb5f5d667b19bc9a3a660a646804b",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/deployment_profile.py",
+      "canonical_blob": null,
+      "parent_blob": "02cc0af3133029623b9542ad3279d730e6baaed2",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/deployment_profile.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "0713788a370ff9d1a07f772aa2819545fa4ee6b8",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/gene.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "836f6d79d44586253c7c2e155a175233e62b6a9b",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/geometry/topology.py",
+      "canonical_blob": "e129556fa5bb3892c5c51f0d9ffe650378349a5f",
+      "parent_blob": "84bf030b0de416195a965f81d15143953a158aeb",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/geometry/topology.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "bd7862af193b2453a1febf5a4be0b4de11020147",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/negative_witness.py",
+      "canonical_blob": "5ffaf5e00e0820eafffe6022d5430e59fe6c8439",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/physics/__init__.py",
+      "canonical_blob": null,
+      "parent_blob": "51ce6276768a704bbf62182616d325dffe40a858",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/physics/__init__.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "d36d87b420fa17ebdcafd94a636ebecc98c1378a",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/physics/tasw_hamiltonian.py",
+      "canonical_blob": null,
+      "parent_blob": "e7df1d6c455ab910548dd26377c75239935ab0c4",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/physics/tasw_hamiltonian.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "cc6fc8f92e1f07267e9aa479f4b07a834801e2b3",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/recovery/__init__.py",
+      "canonical_blob": null,
+      "parent_blob": "1527e836a4afa9c4afd8426cf18f62a70801c51a",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/recovery/__init__.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "0ed083cf4e5ece244995e09aaf7d550af69c6bf4",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/recovery/phoenix_recovery.py",
+      "canonical_blob": null,
+      "parent_blob": "1e352df026a9693168247830fbae1a06c844fc03",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/recovery/phoenix_recovery.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "88480243b9cf2606d42e9e4949ffb1819f23ae04",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/runtime/__init__.py",
+      "canonical_blob": "ff64d6ab9874876ea9c90f10b3af040c1b6bcf70",
+      "parent_blob": "1e8407ca53048f288700d85e44806b3327cd26d8",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/runtime/__init__.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "a8c3999b8b1a6ce37c4f9228633e44b02631806b",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/runtime/sovereign_runtime.py",
+      "canonical_blob": "e2fd3fa1f84418813345b217e7cf280ee6755813",
+      "parent_blob": "07248cf9af601ec8f299d48101954208fd8d26ce",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/runtime/sovereign_runtime.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "4c7676c50e720c74f281cae1c8b88520cf80730f",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/runtime/unified_verifier.py",
+      "canonical_blob": "61673e20041d7409f7143c889e76a836cafbd56a",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/semantics/__init__.py",
+      "canonical_blob": null,
+      "parent_blob": "d31cf0ecb199ccd7cd8321e0c305af915d8c5d6c",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/semantics/__init__.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "72b0afb5f7c024bd6ea63b18495bf58ba49c19d4",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/semantics/context_snapshot.py",
+      "canonical_blob": null,
+      "parent_blob": "2bb7cced12db655c35376c0de9438ac13830610f",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/semantics/context_snapshot.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "16540c6df80447847a0929905d81b8f3838b3b01",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/semantics/definition_id.py",
+      "canonical_blob": null,
+      "parent_blob": "f315f03efc03ebde8657d6ab6402d832204e8b9d",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/semantics/definition_id.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "f41a983645d1b51452fb8d508ee0b6e136b17390",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/sensing/__init__.py",
+      "canonical_blob": null,
+      "parent_blob": "0e4a3d2f141a466f7ddcde278bc98e9f72d58e6f",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/sensing/__init__.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "34e7f6bd39bb02ecaa69ee73e9b783e5cc12050f",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/sensing/mutiny_detector.py",
+      "canonical_blob": null,
+      "parent_blob": "299725c062bcc63051707e49294e4c058b719cf6",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/sensing/mutiny_detector.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "e80a9898316cb3c9a2a869487f387a8b36e9676a",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/sensing/stability_monitor.py",
+      "canonical_blob": null,
+      "parent_blob": "be86df59c8a69c99397535c9c0bac655226cbb9b",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/sensing/stability_monitor.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "9009d007c6ff2b698458939f3210cd3bf41d162a",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/verification/__init__.py",
+      "canonical_blob": null,
+      "parent_blob": "bad0e7246038678617e3c6374b2c2dccfa8603e4",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/verification/__init__.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "247ced0b3309f30247d9647fc43bbb2875a5cfce",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/verification/admission_gate.py",
+      "canonical_blob": null,
+      "parent_blob": "afc206c85e932ee2ccda4af617b5d81b25b5fabd",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/verification/admission_gate.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "8cc44ee57e2b5927d11190ccdf67c71216237c11",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/verification/universal_verifier.py",
+      "canonical_blob": null,
+      "parent_blob": "ae8acc2187ce7953c06deb8658338324564b21bc",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/verification/universal_verifier.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "c09b2d9e2d1b97c7e004bca688db4bf6bd6e49ce",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/vertical_slice.py",
+      "canonical_blob": null,
+      "parent_blob": "3ad4ba1a49d43cf4fabc2386231201f9e1d1848c",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/vertical_slice.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "8d57cb570228e57c4b333b3709f4127c88166680",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/wakechain.py",
+      "canonical_blob": "d6957472026d791d943dc9b93cf4686bcb269ba8",
+      "parent_blob": "0616a4a7b627e18d29aa09a190e89ea0a09064cd",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "core/wakechain.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "912d953d7b860ecf6de2ad0ed2618b2f60775488",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "create_genesis_seal.py",
+      "canonical_blob": "0829d0e9948eabecb803e78afb2385a043212e4b",
+      "parent_blob": "352da54ad6fc61fa436b62474bdfcb69b2013d86",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "create_genesis_seal.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "fc5f9ee2620bb898b678899cb8a04b6702e2d9ee",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "demo_shadow_scan.py",
+      "canonical_blob": "36480e037b7628e4a11e991277d32a635add7791",
+      "parent_blob": "8a5daad6335eb9d23155cd5ed230b6edfa5a0894",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "demo_shadow_scan.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "54a36f4d5748344c046f1aa721f16d4a3af83be5",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "demo_tas.py",
+      "canonical_blob": "c5b265e9fa154afdf65141afcb49e9d7980e2e60",
+      "parent_blob": "6d93b118df6572cb822273a725ea6ec0ebe2fbcd",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "demo_tas.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "c78b60b9f984f3f0d7b8c8b036ba1c6fecb2289c",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docker build -t tas-agent:latest ..tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "cd5b7eee7c62b7d66c593b094af56ce136593696",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/DOCTRINE_AND_ARCHITECTURE.md",
+      "canonical_blob": "4d61fdd74e2a3a583f9b15bf74335302fc0e448d",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/SDF_PUBLIC_CAMPAIGN.md",
+      "canonical_blob": "a5d7afea830a4a54df8f592cf6f9f80ca2570750",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/architecture/canonical-sovereignty-theorem.md",
+      "canonical_blob": "10bf6f3b6889140cffcdabb204873e1d920241c6",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/architecture/repository_layout.md",
+      "canonical_blob": null,
+      "parent_blob": "0bc26daf549afaca99eef7e26c60dd2171717bad",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/architecture/repository_layout.md.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "92dd64cef45e10c2f4c996a20fefc2d95398b44e",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/assp_integration_blueprint.md",
+      "canonical_blob": null,
+      "parent_blob": "9217be7fd1e8212a2a33bb7f705fd138b4663eeb",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/assp_integration_blueprint.md.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "a6ef538c45580a1c065fec059d67f86f77419e9d",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/contracts/production-runtime-adapter.md",
+      "canonical_blob": "7284229a4ea5cf1cb3e0d9c47513ac445f177f79",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/core-theorem.md",
+      "canonical_blob": null,
+      "parent_blob": "4b063efc7b442216e56e714c379d460cd0764daa",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/core-theorem.md.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "72d3d1c08ebac92eaa74f3f50b8857c5a333e06d",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/corpus_migration_architecture.md",
+      "canonical_blob": null,
+      "parent_blob": "d71f5987e7ae6d807a3614f765c7e1692f3b0f64",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/corpus_migration_architecture.md.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "e00adf5879f1e0102355a8ac02c35174c859e6a8",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/explainer/LICENSE",
+      "canonical_blob": "2921fbc1a82d043a27efb32cd2a19cfb19de27a9",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/explainer/README.md",
+      "canonical_blob": "90ecfd801d98907ab03e90911ec699597534c871",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/explainer/diagrams/state-transition.md",
+      "canonical_blob": "f3e2ce44801b605c15164860f318eb38c3cbf7b7",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/explainer/docs/admissibility.md",
+      "canonical_blob": "a3acb416c8eba51951defb09dcf44fd4d7803f22",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/explainer/docs/ai-assurance-brief-2026-09-21-28.md",
+      "canonical_blob": "f2bdf421a933c9128afc8c11d6a644f50b740bf9",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/explainer/docs/canonical-vertical-slice.md",
+      "canonical_blob": "7d3250bb0b364b59a33051cc1abcdc40386cadfb",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/explainer/docs/constitutional-meta-layer.md",
+      "canonical_blob": "b9d54a344dfe26178345856ee51ddf9d1b963f0a",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/explainer/docs/cursive-computation.md",
+      "canonical_blob": "71f2ac6413b41b1df40994e9f022b6d540662715",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/explainer/docs/foundational-axioms.md",
+      "canonical_blob": "1d1c4564dacc0ec6d706c38d9ed3739d8f6706b1",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/explainer/docs/irreducible-state.md",
+      "canonical_blob": "fb2e01dac65bd108727b913de8731bde57868799",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/explainer/docs/refusal-semantics.md",
+      "canonical_blob": "106727120a26339fd32389451dd169ed3e6f24d3",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/explainer/docs/tas-dna.md",
+      "canonical_blob": "b67be0b89061a993d267b5fafe9a38fab4ffc0b5",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/explainer/docs/the_tas_recursive_contextualization.md",
+      "canonical_blob": "916c1fbebf0721ee613dc7f0994c11049ae95c3a",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/explainer/formal/state-machine.md",
+      "canonical_blob": "6722753182b081dbd24fed8f6e8b9cb0be4923e8",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/explainer/spec/terminology.md",
+      "canonical_blob": "fec03996c12bb4a3080f7342c07e0367f6805ab6",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/first-contact-grok-endorsement.md",
+      "canonical_blob": null,
+      "parent_blob": "5ba98241439287cecaf8f758ed5d906ab5b07c32",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/first-contact-grok-endorsement.md.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "9006ed7872674447da9785274e350d422aad7093",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/history/README.md",
+      "canonical_blob": null,
+      "parent_blob": "6b403070eee24152c50414908a8e96846815c4e5",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/history/README.md.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "497781967e53d1e85303527237d73572e3e3da00",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/migration/repository-inventory.md",
+      "canonical_blob": "e3119c9821520db13df34530cacbe5cdaea92230",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/organic-vintage-public-record.md",
+      "canonical_blob": null,
+      "parent_blob": "1ea9ba24711f8bdc6436ebdf51ce74498774eaba",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/organic-vintage-public-record.md.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "c2b6025354dbecc2848936c8ef482cf26324d91e",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/release/release-2026-05-pr-triage.md",
+      "canonical_blob": null,
+      "parent_blob": "88500f17bb7b1f39ffadb470f40b98cc3e09ee5f",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/release/release-2026-05-pr-triage.md.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "1531120361090be44590d0f941f0496bdd5bdb8e",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/specs/SOP-TAS-01.md",
+      "canonical_blob": null,
+      "parent_blob": "9e7b001a85216a31f14861b63b55c673b3c21591",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/specs/SOP-TAS-01.md.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "29b25ec3410e7827563260db7e63f43611081928",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/specs/intelligent_self_similar_design.md",
+      "canonical_blob": null,
+      "parent_blob": "c49dcaa26ceca0524b2d67f4b6790c5c9cd3116e",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/specs/intelligent_self_similar_design.md.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "c5999fd90e9c2f4f2789e7e4557c1c2584525ba6",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/specs/ioc-assp-2026-08-21.md",
+      "canonical_blob": "ebb2f009858fcdcad201377c40fe8eb64e1cdda2",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/specs/manifest.mdx",
+      "canonical_blob": "e2dddae029177b24b3a81f61f5c014310006ed51",
+      "parent_blob": "54504d0cc2abeb8c9a52624c29d422b1e815230b",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/specs/manifest.mdx.tasmeta.json",
+      "canonical_blob": "4b0addedfe03161b067f75bb566ebe65e1367237",
+      "parent_blob": "0e6b971a8b72d924e45090014c60a472cc0c9ba9",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/specs/negative-witness-ingestion.md",
+      "canonical_blob": "c20b4cc2a6e7f13b45e225cefb3b1292dfe5423a",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/specs/refusal_receipt_schema.md",
+      "canonical_blob": null,
+      "parent_blob": "5c6a2533c7b5ee761e590203726bec0895e6e17c",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/specs/refusal_receipt_schema.md.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "50a5ac86987ad1e22eb70bd1fcd66c46a3bb5adf",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/specs/simulation_boundary_invariant.md",
+      "canonical_blob": null,
+      "parent_blob": "b198e6faf69653daf015a7d95476ff851cd2851e",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/specs/simulation_boundary_invariant.md.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "a99d1a25e6d25cce292757d5616cb557a84d7ae4",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/specs/sovereign_innovation.md",
+      "canonical_blob": null,
+      "parent_blob": "ff919fafdc47a621474add782fcf0f0e1d687a93",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/specs/sovereign_innovation.md.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "aa0039b3e1d3ac64db2904cc006dcc1c28717d92",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/specs/tas_0x_agent.md",
+      "canonical_blob": "d840fced5c30ac76c943218903d0dd36f7b13702",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/specs/the_mechanics_of_sovereign_innovation.md",
+      "canonical_blob": "e7f4b1e4e2f879f163940a49cb693d7ea1109eb1",
+      "parent_blob": "0328e28cf0df220a15009e4ac2becab51afc9c47",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/specs/the_mechanics_of_sovereign_innovation.md.tasmeta.json",
+      "canonical_blob": "fec93b4eb4d37c72c6503fc39201507f4e2ab64a",
+      "parent_blob": "c23bfe635d82ba05886560e4fb0e2105b86eeaab",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "docs/specs/the_y_knot.md.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "685a24611192181b6ae5f5cd17388e21ffba9854",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "double helix spiral.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "c106c5de0484bc7c642fe138210da8f52f184b69",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "evidence/migration-manifest.jsonl",
+      "canonical_blob": null,
+      "parent_blob": "6f2abd371c841d0e005a6cc048f0123267e922a5",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "evidence/migration-manifest.jsonl.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "abe07d218fa1926eb29e96071241be944605db38",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "evidence/migration-receipt.json",
+      "canonical_blob": null,
+      "parent_blob": "c1ff10c9246fc38b96a8b6dc98ff3c504aa1bea5",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "evidence/migration-receipt.json.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "0d74ff2cdd9adfcab70bd2eb77dbebba819e5c0d",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "find_nonce.py",
+      "canonical_blob": "d188ee4d9896616c654e36f9099f38461f576d0f",
+      "parent_blob": "343cc8f4c7b6ff2c5076aebca4c41cf8a3f55c37",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "find_nonce.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "8f6c8b973ad457ae633d460a1766326bb8b56372",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "format.py",
+      "canonical_blob": "868bb7ec0f66d92be7bc03369cc23d0b7e8827ea",
+      "parent_blob": "8257ea77e7ed003cd3c599745a52c1dcd358b658",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "format.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "957eb7dd749a487ce88af763dc9f3ecee96b6029",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "generate_plan.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "0cd900a0e8c25755121e957585d004408f83e859",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "lake-manifest.json",
+      "canonical_blob": "8811a8866bb834749a33b486697679365a89bdf1",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "lakefile.toml",
+      "canonical_blob": "8e09029e24b9bc6ce32ed71acda1630632986799",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "lean-toolchain",
+      "canonical_blob": "5a9c76dc98c08482fd62c2783dfe31059dcb5765",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "ledger/admissibility-genesis-entry.md",
+      "canonical_blob": "96bc7afc0ef56b8b8f68a3041f38712abe196adb",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "manifesto/Pythonetics_Manifesto.md.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "05b0cbc7e79c27a96414127990959609819f08f0",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "mgi.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "22375cf838d6fd605c4a4fd7cc6f6c773fc0562f",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "pr_description.md",
+      "canonical_blob": null,
+      "parent_blob": "e953be32e5059cc60e2583f2a647638994984f82",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "pr_description.md.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "5ac201cd86a8a55dce362314d177005003709bf9",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "pr_description.txt",
+      "canonical_blob": null,
+      "parent_blob": "218b5b24694353a3401c24412bc003c828156199",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "pr_description.txt.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "d9bed5d99f7a4ebbb58d446dafa8efc29b37c589",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "production_runtime.py",
+      "canonical_blob": "07324be8a953fee90b2742c20302b704cd91fb4e",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "pytest.ini",
+      "canonical_blob": "08a833b0ba3779d3f60cf8e5288919ddcfc15007",
+      "parent_blob": "b3f782ce3341c2c87e037256f718597b55ddf4d2",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "pytest.ini.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "4b36f0f2f99f15a791e3b34eed144805c0acc4ba",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "requirements-dev.txt",
+      "canonical_blob": "762c9d493fc19c24ccc72eb32b0cceb40906885d",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "requirements.txt",
+      "canonical_blob": null,
+      "parent_blob": "e30c06fab62e598331788623d8a7095934ee5ff1",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "requirements.txt.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "6851d5f330c3d4172ad96e01507dd325c073af0c",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "response.md",
+      "canonical_blob": null,
+      "parent_blob": "7ce1d0bf25c11d6f8c498ca6f6617e0af494eaf5",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "response.md.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "10cbb8bc9cdf4adca98b7f11f52faeddae22453d",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "run_vectors.py",
+      "canonical_blob": "b88ca827dd56099d009170181361b25e9c5be653",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "runners/00_verify_fixtures.sh",
+      "canonical_blob": "1eb45b5323f187e80ad259baecb1f982cf5c2d86",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "runners/01_run_receipt_checks.sh",
+      "canonical_blob": "baf6aa5067ea5ee632971b2bd0be4792f9e6d2e1",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "runners/02_run_benchmarks.sh",
+      "canonical_blob": "959619a62c73409ea59dabe261f122756d05322b",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "runners/03_run_fault_tests.sh",
+      "canonical_blob": "3999d8b86cf741e32dfea92d273a75596ef22aaa",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "runners/04_generate_receipt.sh",
+      "canonical_blob": "28f69a8439d4b8984243c04b1aaefc27e4a9ef8d",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "runners/entrypoint.sh",
+      "canonical_blob": "e3c81ad7e038eba9c7fd44d817a10b50e9b38834",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "scan_output.txt.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "fa243b48de468f5444ca2a6604e9f5a871e62116",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "schemas/admissibility_receipt.schema.json",
+      "canonical_blob": "27234699b998093dc0131e334bda15027056616f",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "schemas/negative_witness.schema.json",
+      "canonical_blob": "7bff9c08aa9afbe5c492784dafbd9d9d00d59a47",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "schemas/paradata-receipt.json",
+      "canonical_blob": null,
+      "parent_blob": "fdf2eaa7d4ba64bea8ab0a9feb70cde6950ae5c1",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "schemas/paradata-receipt.json.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "d305aa1ff0b817fa35b0713ecd49486d02359264",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "schemas/refusal_receipt.schema.json",
+      "canonical_blob": "9600d35e6def040415e2493b383e625a3247f22e",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "scripts/benchmark_ethics.py",
+      "canonical_blob": null,
+      "parent_blob": "333c31b358e230752b5278ef1ea6c663b3ebdf09",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "scripts/benchmark_ethics.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "57715f5c8ea9203ca28e46434e9c786e8a56784e",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "scripts/benchmark_sentient_lock.py",
+      "canonical_blob": null,
+      "parent_blob": "301e02baf9a62da6a01692d31329e931ae061bb7",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "scripts/benchmark_sentient_lock.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "5e499fe5e01d9a53a8db372c941081cf33265e3b",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "scripts/day-one-payload-steward.py",
+      "canonical_blob": null,
+      "parent_blob": "97ae6859d2f4bdfefb2c4692490d633d538dce71",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "scripts/day-one-payload-steward.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "c13cecf50fee9880d6c62601271dcc0bde3f2e2d",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "scripts/day_one_payload.sh",
+      "canonical_blob": null,
+      "parent_blob": "32971daf6e6396bbabed27aa152c662201df6e5d",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "scripts/day_one_payload.sh.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "839d288e113283556f13e30e08d8ae5e4ba16d3f",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "scripts/itl_anchor.py",
+      "canonical_blob": "9f4f6aed52545fd76b4a96d94467110012446eca",
+      "parent_blob": "cb6fdebae42965958fa60cd5a8582fbbcc4863d9",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "scripts/itl_anchor.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "94ec0abbbd8a7d5d865789622c6ae3448265b41d",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "scripts/migrate_corpus.py",
+      "canonical_blob": null,
+      "parent_blob": "b28063703ee32472172df43514c476a9d93dca1f",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "scripts/migrate_corpus.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "9fcf8189b9e8dae4469a1c6be6f40379cb78ffee",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "scripts/reconstruct_commit_lineage.py",
+      "canonical_blob": null,
+      "parent_blob": "d8f001d28672dcd35b3fa8fef86ac916046e4a5f",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "scripts/reconstruct_commit_lineage.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "f90af39bdb73b4040bbeebea432a2e0ff1647bc5",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "scripts/tasverify.py",
+      "canonical_blob": null,
+      "parent_blob": "186762dafd98abd6b4c72c2992f258acdc0db893",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "scripts/tasverify.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "4eced0f89bf271b19d826ae76beda31a8938843a",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "sdf_admissibility_daemon.py",
+      "canonical_blob": "ba7ed840ba727e80c144f7f8e316f1f941c9e58f",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "sdf_evidence_envelope.py",
+      "canonical_blob": "9a796d1fc49075f96fab9c90d107169e350b4aab",
+      "parent_blob": "f693f1c3eece2e8ce5866441e8c3b2c5d74228e9",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "sdf_evidence_envelope.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "11169afc7500582a25640b3b59e55a141dc17bed",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "sdf_tas_interface.py",
+      "canonical_blob": null,
+      "parent_blob": "d53436fc7c3190aa39ff51d1aacb0d8372d2b44c",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "sdf_tas_interface.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "dd6f951e13ed02d913dfa018f390efed0132b7cd",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "setup_hippocrates1.sh.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "d7f3fade89c9814c2f519f5bf2b28eaba8454960",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas-conformance-v1.json.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "a92ff0f763a925f1efa034aea2a9a95153f3a7c1",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas-merkle/Cargo.lock",
+      "canonical_blob": null,
+      "parent_blob": "e4754c8a7de879cac533e5a623cd58017175146b",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas-merkle/Cargo.lock.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "494576e50ebda69b60ca8761ac334a6d6c46c144",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas-merkle/Cargo.toml",
+      "canonical_blob": null,
+      "parent_blob": "a655a86702285aea3248344fc867fd6261b8ccb8",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas-merkle/Cargo.toml.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "1d9536bd8f144942b254a88ff63ce4f008ea9077",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas-merkle/benches/rollback.rs",
+      "canonical_blob": null,
+      "parent_blob": "f75353b6c576ec47091c9debafc47bd90803eecb",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas-merkle/benches/rollback.rs.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "9b3bd0f051e681bb701439f27e95e1eae779963f",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas-merkle/src/checkpoint.rs",
+      "canonical_blob": null,
+      "parent_blob": "04cbb8ea45915847325a88c40664a4ee40e27f7a",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas-merkle/src/checkpoint.rs.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "bdf0269674a9818213e70edd27b198f4aa992c3c",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas-merkle/src/error.rs",
+      "canonical_blob": null,
+      "parent_blob": "50c01f67f5a779771d074f3c2a3b3c008bf5e951",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas-merkle/src/error.rs.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "a7b005544f5b079e2850a86feec0ccaa462497eb",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas-merkle/src/hash.rs",
+      "canonical_blob": null,
+      "parent_blob": "69025df4255cfd3b6d3741cfff7d74aa526c54d2",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas-merkle/src/hash.rs.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "a6de3d526a321fa1c52a8aab093bfc6d82029744",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas-merkle/src/lib.rs",
+      "canonical_blob": null,
+      "parent_blob": "0052936e078fe0c2bcbe6a3772ff7e1afed510ea",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas-merkle/src/lib.rs.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "90cb43c010c6c03fd381188a1b430196377d24d4",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas-merkle/src/node.rs",
+      "canonical_blob": null,
+      "parent_blob": "9ac0bfac99a8cb50bc9667eaeccf77abd7d66915",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas-merkle/src/node.rs.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "bcd0358a6fa70da735d0b3aff890b43be819590a",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas-merkle/src/phoenix.rs",
+      "canonical_blob": null,
+      "parent_blob": "fe27a9102fc6fbedcc78d3a4ff89464a132eaf6e",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas-merkle/src/phoenix.rs.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "5222d13f8e793e3d4b192092fc3f60005a6e2452",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas-merkle/src/proof.rs",
+      "canonical_blob": null,
+      "parent_blob": "ce62e14e7db8b4ef037a2be784e029b95870ea5b",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas-merkle/src/proof.rs.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "f73165c53b9ec246e7e5eb2928aca815f6ec3837",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas-merkle/src/tree.rs",
+      "canonical_blob": null,
+      "parent_blob": "b0cad33fe6415fe59c44fbe019878d41c69a8e6b",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas-merkle/src/tree.rs.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "40ad9574b06fcafe575ff991730f7363d82082ab",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas-recursion-conversion/tas_governance/__init__.py",
+      "canonical_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "parent_blob": "8c14b924c9e899c05e229579cbd099e8596af82a",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas-recursion-conversion/tas_governance/__init__.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "cde4802afbbcceb7837bef58bacf4bcc2f1cf99d",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas-recursion-conversion/tas_governance/core/__init__.py",
+      "canonical_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "parent_blob": "8c14b924c9e899c05e229579cbd099e8596af82a",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas-recursion-conversion/tas_governance/core/__init__.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "647bf171dc5e4c2eb1e892c782aaad2304418c84",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas-recursion-conversion/tas_governance/core/invariants/__init__.py",
+      "canonical_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "parent_blob": "8c14b924c9e899c05e229579cbd099e8596af82a",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas-recursion-conversion/tas_governance/core/invariants/__init__.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "60274d19cd0ef9f45f06133070b3486abf4be9e7",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas-recursion-conversion/tas_governance/core/invariants/sovereign_innovation.py",
+      "canonical_blob": "a009970076dc4a9d87bd64a84eff0a60ff3b9a26",
+      "parent_blob": "3ca6883d3fdb3275068b8c30455447127d872c24",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas-recursion-conversion/tas_governance/core/invariants/sovereign_innovation.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "c7ca3d6135158e35052f05c04605fd45c4c6536f",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas-recursion-conversion/tests/test_sovereign_loop.py",
+      "canonical_blob": "153d2b388fa208e6af181f66eefd879d88006c78",
+      "parent_blob": "acd4994cf54c28ca64816d07a56810089bd7be92",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas-recursion-conversion/tests/test_sovereign_loop.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "f053203165483abaac99401fd954a17e7eaec2dd",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas-stack/Chart.yaml.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "38c3d85345e128aac512c1455d5255d4a181c5bd",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas-stack/templates/_helpers.tpl.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "3cde32ef5ac4f291efcb44a3df606086871964b1",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas-stack/templates/configmap-opa-policy.yaml.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "cf1f8e05d52dd1276c3f605e39e0391c157f161d",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas-stack/templates/phoenix-deployment.yaml.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "03ef90381aadf3a245e188dc8ba6cef55e07cc1c",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas-stack/templates/pii-scanner-deployment.yaml.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "c543f827f2bf5f70b8f1fe7dcddf23b3646e073d",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas-stack/templates/pii-scanner-service.yaml.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "93aa352f36a1df24ba829358d9c556d804245b45",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas-stack/values.yaml.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "843cd6dba76bcd7569b02d884ab6072f121e8caf",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas0x/__init__.py",
+      "canonical_blob": "6b3fe722d7a7fe41598221335addf7714540a092",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas0x/agent.py",
+      "canonical_blob": "d40c702d7c8c8c1b3d5d5099dae48572239b7ce0",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_1st_principles.yaml.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "e8de11011e1f613de31f14a2ea47f23d0a0bd23d",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_admissibility.py",
+      "canonical_blob": "789ec6210044e4858bfd3b1a2d0b52718d86c055",
+      "parent_blob": "311dd1c7768a23d3e18334227983afda938b006e",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_admissibility.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "e5c633fbdfc41c9d7d63def8cd8b9a12b27ebf2e",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_citation_registry.yaml.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "30a8596d55813d27cfff3da67a4e7fb9af4c2763",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_cite_cli.py",
+      "canonical_blob": "1ed152be955fa57f0bf082c3558597a6010913eb",
+      "parent_blob": "c694e8035e2ffeb7df8b92568d32f1fdc67a10f7",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_cite_cli.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "c199c88b8700eb4b1b6191921bb95e2e8fc71448",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_cli.py",
+      "canonical_blob": "fbb132539ce31fd3a19012db78884f996f4c7f12",
+      "parent_blob": "c028279c715fb5377b72cea6ac8a1e439b24a651",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_cli.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "54fa4cf2cf8f427c1eb43b88ad0c04828bb3a32c",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_conformance.py",
+      "canonical_blob": null,
+      "parent_blob": "181ed0c33fe112a98b226bf155dab286a58ca2df",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_conformance.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "081efc8e5e5ea705879e2d5a5c714deef2730b21",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_conformance_harness.py",
+      "canonical_blob": "1ed09318532674c6b777f6553b9d8e0581e816a4",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_dna_doi_package_v0.1/LICENSE_RIDER.txt.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "72537b52a0908615ebdc40b776ca2577d7b600dc",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_dna_doi_package_v0.1/README.md.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "e99edb799ce0315ec88b63bfcebe3be88daec947",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_dna_doi_package_v0.1/README_OAI_ICF.txt.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "46fac4c07f0bcd8a384d500068d04f3e1219018b",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_dna_doi_package_v0.1/citation.bib.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "9293f6afc31768b7226bd0d010f681df6ac718ef",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_dna_doi_package_v0.1/schemas/tas_meta_schema.json.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "b47aaf1e894d582bd777c1f3fd8d306bce78b179",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_dna_doi_package_v0.1/zenodo_metadata.json.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "ab7d846958a4dcfbeffc67e16c9352a37d7308b0",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_epoch_admission.py",
+      "canonical_blob": "db457aac33c09366a4da0731dcc0408cc27a322b",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_financial_state.py",
+      "canonical_blob": "71488585d52c57e8790b019f36f3f9ea7695091d",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_hccc.py",
+      "canonical_blob": "16824aa5ad5ff8d9780aae63baeb8a2347421ffc",
+      "parent_blob": "e1fd239a5ca2c7565e3bad77cd99d569d3fab0fd",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_hccc.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "ec5cef16e617b9c3ef205e5d4a963db62be0a5c5",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_kernel/__init__.py",
+      "canonical_blob": null,
+      "parent_blob": "ab1f34a97b147066421f6d59f1abcda3216fc045",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_kernel/__init__.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "ede1a7d3dac100b7904dd22dd6ff99e58c007a0a",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_kernel/sovereignty.py",
+      "canonical_blob": null,
+      "parent_blob": "34f696982875c67d1314f30c91e5338217a1d700",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_kernel/sovereignty.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "ef77d2a13a7324a08cd2e6f6c4dbdbfc9abbd970",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_linearizer.py",
+      "canonical_blob": null,
+      "parent_blob": "5e9d07e00b114816ac5dbce0b35e58bfdaba1b5b",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_linearizer.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "c45194414635d9b3b192887533b66e55ddeb3cea",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_logos_gatekeeper.py",
+      "canonical_blob": null,
+      "parent_blob": "50467e354ac615347dd828f77c359b26c4017472",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_logos_gatekeeper.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "a91c4a474e3566cb5d764877fb601c2b9a422936",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_openai_bridge/__init__.py",
+      "canonical_blob": null,
+      "parent_blob": "607b4a3654e787e14e5f263b964d5e646c3b0754",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_openai_bridge/__init__.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "e3ee4457e5af92b29e3c6226d98f1e40e2d11ae4",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_openai_bridge/authority.py",
+      "canonical_blob": null,
+      "parent_blob": "5c94838aa45612d9e9d38cc936fdb3a2f09a2f26",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_openai_bridge/authority.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "8be033f6d23551fdc61feb23533cdd8dd58f0039",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_openai_bridge/bridge.py",
+      "canonical_blob": null,
+      "parent_blob": "e073bf2d5a3d2fb4094ee32125ab9a6fc32a7e64",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_openai_bridge/bridge.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "c63222df0969422a9808518d459bdca1f54923fc",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_openai_bridge/gates.py",
+      "canonical_blob": null,
+      "parent_blob": "4c33c1aceab78b84155b08a7cd451259188a5cde",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_openai_bridge/gates.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "568e3dec3f174c02838a556e1348fc7b002f54b7",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_openai_bridge/ledger.py",
+      "canonical_blob": null,
+      "parent_blob": "09ebdbcba8f779978c8b10dd7e0662657f83aa7f",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_openai_bridge/ledger.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "27e76b33bb6b73e109674a0066291dbda4eded29",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_openai_bridge/polymath.py",
+      "canonical_blob": null,
+      "parent_blob": "62efc945a1d15a907d0c23b4f3e34f29b76e34c3",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_openai_bridge/polymath.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "887329dc99b82677f65bbff76f89c15d7ca7ef3d",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_openai_bridge/receipts.py",
+      "canonical_blob": null,
+      "parent_blob": "bd7ac434ae223df388620b68a3dc19c19f3ac8b2",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_openai_bridge/receipts.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "d4456b9f02c1c65485ca8f5c643e9434cbedb539",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_openai_bridge/refusal.py",
+      "canonical_blob": null,
+      "parent_blob": "49eae3d36a50103036118eecb89593e18c3abca9",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_openai_bridge/refusal.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "af25c8876b113c345e481ea3ed11527bd3c66b05",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_openai_bridge/schemas.py",
+      "canonical_blob": null,
+      "parent_blob": "ac2d23d5e99a190128381fbb6775ccefc6e14fcc",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_openai_bridge/schemas.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "5b09fa1458e8473980ce61acf052fecc42bc41cf",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_openai_bridge/trinity.py",
+      "canonical_blob": null,
+      "parent_blob": "51a5b736275e56192f9c4db0fe98ab53bea8bf66",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_openai_bridge/trinity.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "a3d1ff391832842477b7234b572ec93ab07938d6",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_phase0_microkernel.py",
+      "canonical_blob": null,
+      "parent_blob": "ed72c3d0824352dec0ee6860bf2d6b263e543ec9",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_phase0_microkernel.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "213da2fe21561ce62ad825ed2a7846fe77743fca",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_phi_merge.py",
+      "canonical_blob": "34f61ee199fc3e032c75b510f5aa6b28d14d8381",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/CHANGELOG.md.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "b09958a15089377516e1ef5e8c10c4f341566918",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/README.md.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "40521d7d332815270ac597254709d0c76dac7a68",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/manifesto/Pythonetics_Manifesto.md.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "e206205b7062b0db91c7e07d4f112c34ba37754e",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/pyproject.toml.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "86e44713d96378c26f63fc0adc5363cac4f52145",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/src/core/__init__.py",
+      "canonical_blob": "505707b38399acf82a925ffc1bbf8cbc6e5fa726",
+      "parent_blob": "8c14b924c9e899c05e229579cbd099e8596af82a",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/src/core/__init__.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "7ddcbd4d7086c8d73e18d91fb124a6401a7073ac",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/src/core/physics/__init__.py",
+      "canonical_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "parent_blob": "8c14b924c9e899c05e229579cbd099e8596af82a",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/src/core/physics/__init__.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "ee1809cec4bec723ea589816441c60e5a4c8866f",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/src/core/physics/tasw_hamiltonian.py",
+      "canonical_blob": "a48977d52d49d0a27574e73947220b37e467f75c",
+      "parent_blob": "8c434af5a0a91dfa7a20110d4ac5bf48bd9bb65b",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/src/core/physics/tasw_hamiltonian.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "747798ffbf8f36473cb206acc85e6ef5597d27a7",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/src/core/runtime/__init__.py",
+      "canonical_blob": "ff64d6ab9874876ea9c90f10b3af040c1b6bcf70",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/src/core/runtime/sovereign_runtime.py",
+      "canonical_blob": "e2fd3fa1f84418813345b217e7cf280ee6755813",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/src/core/runtime/unified_verifier.py",
+      "canonical_blob": "61673e20041d7409f7143c889e76a836cafbd56a",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/src/core/sensing/__init__.py",
+      "canonical_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "parent_blob": "8c14b924c9e899c05e229579cbd099e8596af82a",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/src/core/sensing/__init__.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "a9261ddbac0db2d51e1114d3bd531a6a85ea7cfa",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/src/core/sensing/mutiny_detector.py",
+      "canonical_blob": "44c55fc5d5a857a0bb7fc32ec935b2e807df7151",
+      "parent_blob": "a1b24a1a0743a9a32abcbd0508a6e82d5b59bcc5",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/src/core/sensing/mutiny_detector.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "c2dc4cb11d299b6f2bd038507622fa8a1745cf7c",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/src/tas_pythonetics/__init__.py",
+      "canonical_blob": "87e99dfadd9a9eff5e231131ca0ab7a65df5cfb1",
+      "parent_blob": "6de7f67ee502f8a1fb5dd3d8e58dd621089e1ebc",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/src/tas_pythonetics/__init__.py.tasmeta.json",
+      "canonical_blob": "7480ad0dace73a18982bdf830e89176ffcdc5ff5",
+      "parent_blob": "cf1cc7c23319faace03259c7bc5d8c7cc3974362",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/src/tas_pythonetics/context_binding.py",
+      "canonical_blob": "d09907a79db9a5df47a25415dd71574c3fd820c0",
+      "parent_blob": "ff721a18c058c7b564befc12b122177e55252ed2",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/src/tas_pythonetics/context_binding.py.tasmeta.json",
+      "canonical_blob": "3b90117e04a11edce6fba207e16098ec4b301458",
+      "parent_blob": "8441b060c65593a667bd32fbb7f843cbfce77cd1",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/src/tas_pythonetics/drift_detection.py",
+      "canonical_blob": "933357e459cae7f911f015c7c54d746a4fb4c8d5",
+      "parent_blob": "10f18b5dbf9fb9e94912c68723f61ea38539f802",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/src/tas_pythonetics/drift_detection.py.tasmeta.json",
+      "canonical_blob": "2e6e4a99411b3a99b4223658b5aa88bc1036caa9",
+      "parent_blob": "339a30844166e894f36ea73986fc65be9e58f0b5",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/src/tas_pythonetics/ethics.py",
+      "canonical_blob": "b0abbf944c96c90f08864a363a9aef5312196435",
+      "parent_blob": "ea215af76816dcb31e07a5c33f3606e56a129d6e",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/src/tas_pythonetics/ethics.py.tasmeta.json",
+      "canonical_blob": "853526a950686c029027969e3a5360ef09d5fe2b",
+      "parent_blob": "29ee5139867c8329107452dafa0f2ff99a89360c",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/src/tas_pythonetics/git_safety.py",
+      "canonical_blob": "f49c63ef26b37609b62dde3d2b734ddd94e8b1be",
+      "parent_blob": "9f8817b424089da07623840511a2b283b4f2f9c0",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/src/tas_pythonetics/git_safety.py.tasmeta.json",
+      "canonical_blob": "aead74fa7d5fb5dc74f8bb3a192632c4db9ebf9b",
+      "parent_blob": "d78d7576658f15867ed3297194afb4f14e04d265",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/src/tas_pythonetics/lineage_security.py",
+      "canonical_blob": "b7764c3f3d5b5b24560ae97f80eb6dd1c7bda54f",
+      "parent_blob": "856ebc9dc153f4aa7119ffaaee682570f6cd9681",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/src/tas_pythonetics/lineage_security.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "556beba382368c95a9302fb98696dea77db63abb",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/src/tas_pythonetics/logit_runtime.py",
+      "canonical_blob": "1b15d0f5346ad19b79e68fd752ee29e64102e190",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/src/tas_pythonetics/organic_mechanics.py.tasmeta.json",
+      "canonical_blob": "56ba274d406b134bf94f158401731d2284c04547",
+      "parent_blob": "6935c033897c4ccc78ae80bfa30c7b0082c5378c",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/src/tas_pythonetics/paradata.py",
+      "canonical_blob": "c36e9f0eb6e594ef35379b3b947b380680f5ff9a",
+      "parent_blob": "a25018077ba3d17188823f7b98a5cb74e6b96530",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/src/tas_pythonetics/paradata.py.tasmeta.json",
+      "canonical_blob": "cd6b683f6924fe01eb1411be7595cae2ff80acd2",
+      "parent_blob": "90202813687ef35a58fa5acc83968b47cba0fab1",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/src/tas_pythonetics/recursion.py",
+      "canonical_blob": "93f70bbc656f1d85b616f2a6aa2e227fe00f4ec8",
+      "parent_blob": "281c22955871be9a570bb17510d064d3f4480cc2",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/src/tas_pythonetics/recursion.py.tasmeta.json",
+      "canonical_blob": "f2306cebb5eb08cdc28c1b4dc2b9aa2605780a26",
+      "parent_blob": "c6dbce00b599de1fdeb02ca9b7018a9ece10be40",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/src/tas_pythonetics/replit_connector.py",
+      "canonical_blob": "c4ef76f8c6b985bdaf8875885bfcfb330607b8e4",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/src/tas_pythonetics/sentient_lock.py",
+      "canonical_blob": "2b94fe3782934ba541468d64947114e7ac5cdfb0",
+      "parent_blob": "a2c8d8c59a9575def5d64730fa1b39852bbd1a05",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/src/tas_pythonetics/sentient_lock.py.tasmeta.json",
+      "canonical_blob": "94c54dcc58f8a3edfbdf84f5425785f2d9454c0f",
+      "parent_blob": "8d3a66fa0eec723ae1cff501468f824d6ddc5299",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/src/tas_pythonetics/tas_processor.py",
+      "canonical_blob": "f779a029802ac34b235d7cc2ac05acf37e4fc8a4",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/src/tas_pythonetics/tas_pythonetics.py",
+      "canonical_blob": "928d9b2a0bacdcbd748f8479f8a94e03b12c1e30",
+      "parent_blob": "74e90d94427943e2e405535b5b714e881d5d5899",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/src/tas_pythonetics/tas_pythonetics.py.tasmeta.json",
+      "canonical_blob": "38fd3fa1176f467f201d7863912049c503437245",
+      "parent_blob": "c66c933408dd3bcbd163a638bcbc1883a98c7b62",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/tas_cuda_engine/setup.py",
+      "canonical_blob": "34cc2b0d33118cf7c785d82d36d5a375028db99c",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/tas_cuda_engine/tas_kernel.cu",
+      "canonical_blob": "b0c86bd9ed738c32d2066287ccf738308fe4f599",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/tests/core/physics/test_tasw_hamiltonian.py",
+      "canonical_blob": null,
+      "parent_blob": "64b7688020a6e28d0df34a64c65d7f75b467b8b0",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/tests/core/physics/test_tasw_hamiltonian.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "2656ad46e737b11024d02328f68b5bcdd8803644",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/tests/test_citation.py",
+      "canonical_blob": null,
+      "parent_blob": "3972803947cf26490cb830c38fcbb7109b2ae677",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/tests/test_citation.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "0340a0f7dde98d9ec91e7be255c3dd7250820115",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/tests/test_coherence.py",
+      "canonical_blob": "438fada48d2fa0895c78d379b65e3dd9345d152d",
+      "parent_blob": "1d95ed06451dce2d0698b95a311b8ba56eb01e62",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/tests/test_coherence.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "8d91efd9c634e2fa0f9d4360bf18e4c5007c3b24",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/tests/test_drift.py",
+      "canonical_blob": "54f31200636262dc4e55d587851a24bc964258b8",
+      "parent_blob": "6c4cb8c9c0d399f5212e90821e6c8060b6fc61e4",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/tests/test_drift.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "d359459dc73c96299694fbdf0b10ff7215af7dae",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/tests/test_ethics.py",
+      "canonical_blob": "81345d6d2027bad2536082c9785edd0b14f50373",
+      "parent_blob": "1695d6b9f8cc1fcd12a4d6e8976b1e649f86912f",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/tests/test_ethics.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "a9c75eded353e488c6ac4801dd96ba7387010d33",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/tests/test_git_safety.py",
+      "canonical_blob": "bf2c3aa739546f5dd03d37ecd7e91e4c87ed616e",
+      "parent_blob": "803cb6e9002155b476d8a1e781314ccd37190cee",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/tests/test_git_safety.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "70f03aaf0c8da1ffdda6217ef1b698b6d31d9ad6",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/tests/test_logit_runtime.py",
+      "canonical_blob": "eef9a200d29c265239b3318efa8177563bc3ec8d",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/tests/test_organic_mechanics.py",
+      "canonical_blob": "e07e6b50b383db044e3dc735ce0da6012d630d75",
+      "parent_blob": "3601cd490dcaa8d41f0e7a3bf9e6c1357697498b",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/tests/test_organic_mechanics.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "acae52f2fc294165ef3d8c010342c599d767627c",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/tests/test_paradata.py",
+      "canonical_blob": "94e73c6a2d5f27aafb34a4eccd390b2b81800c43",
+      "parent_blob": "99075688e29af943a2a7dc62070f35357ee49d13",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/tests/test_paradata.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "5c02630cc5729729603357ac3639502952acb50f",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/tests/test_recursion.py",
+      "canonical_blob": "55f66baab8be763f7f34c6576c8d50625b4e0289",
+      "parent_blob": "0aee9c1a172ce051803ab6078abaf93093d8ece1",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/tests/test_recursion.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "f70aa5db613ec7ecb99bcb6c07f99ec7443fc588",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/tests/test_replit_connector.py",
+      "canonical_blob": "afe8260b7abbcead1d0b0560e66bcfae2b249d92",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/tests/test_sand_blob_refusal.py",
+      "canonical_blob": null,
+      "parent_blob": "f3986bef958b1e29334a7c5f2572886ea9a4938c",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/tests/test_sand_blob_refusal.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "232a6584b37e93c691edbbf5344a177361163511",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/tests/test_sentient_lock.py",
+      "canonical_blob": "9de1995af0c558aace8c4eec6a990dbb217f9c24",
+      "parent_blob": "0e7ace020924a60494dc3fd8bbafa197ce1a38ce",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/tests/test_sentient_lock.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "d78e4d4db953d82fa0c6aa4774b7c2eaa89e5e1c",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/tests/test_tas_cuda_engine_static.py",
+      "canonical_blob": "43d79d7b344633659a372c577961b2351f67c4e4",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/tests/test_tas_pythonetics.py",
+      "canonical_blob": "b33b158f2f71d03899bdad48eeb6b55d7ea44fa4",
+      "parent_blob": "2dcb14fa03b0d514a8eb540139b5a8d4e372efc4",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/tests/test_tas_pythonetics.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "b70ed2e9581d620f01425dc92aa4ff8c071585d3",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_pythonetics/tests/test_tasw_hamiltonian.py",
+      "canonical_blob": "64b7688020a6e28d0df34a64c65d7f75b467b8b0",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_tools/tas_sequencer.py",
+      "canonical_blob": "3729630577e2386bb82e22464d3fcd8dedea74c4",
+      "parent_blob": "3fe1de0f4b3b3f9429e63f2d2c8089eecf06d266",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_tools/tas_sequencer.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "bde59c4d78fbf63cea440804c0eba236a48f9c00",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tas_vectors_v0_7_0.json",
+      "canonical_blob": "583fcc564ba88c3a915afe629ff8ada792744a49",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "test_tas_linearizer.py",
+      "canonical_blob": null,
+      "parent_blob": "a2f9fd089469b763400d61af32eb1a82b71b74ed",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "test_tas_linearizer.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "d8240bfb38aaf0c2ac90acdc71703959e4a10d81",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/integration/test_production_runtime_adapter.py",
+      "canonical_blob": "5f5dc11c77e635cd18cbdd98a04cad21defeaae2",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/integration/test_shadow_scan.py",
+      "canonical_blob": "7121f0fb1e9542e636f51e52b34368db3743480b",
+      "parent_blob": "1a58aeb784154bb06721aaf6e781d0599870b427",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/integration/test_shadow_scan.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "793a166a21086fcab0e1dea09ed99cfa9c1ddb8e",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/integration/test_tas_cli_help.py",
+      "canonical_blob": null,
+      "parent_blob": "602d401bb827ac339d2afb8f208f11a406022a14",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/integration/test_tas_cli_help.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "9e7b703505b34dac6a3c40dfc2ad52864e4dea40",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/tas_openai_bridge/test_client_exception_handling.py",
+      "canonical_blob": null,
+      "parent_blob": "87a4f60c6d54519d944f0ff52eeef141254a4be1",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/tas_openai_bridge/test_client_exception_handling.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "45dd7ffd12fbb5c46b467987dc87a1e172e64411",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/tas_openai_bridge/test_fail_closed.py",
+      "canonical_blob": null,
+      "parent_blob": "f51d5ba6fa51aec2f3fbd798f7d2c9a622d92425",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/tas_openai_bridge/test_fail_closed.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "4c2dd2c5026b7b4a1d8435318ec45ccd55bcfff4",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/tas_openai_bridge/test_gates.py",
+      "canonical_blob": null,
+      "parent_blob": "a6d511b679858044ac9d99e853eebc13c7393a58",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/tas_openai_bridge/test_gates.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "a4cb73bc77792fed3bdb7c0e01b9c9e9a9048e53",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/tas_openai_bridge/test_none_authority_refuses.py",
+      "canonical_blob": null,
+      "parent_blob": "553e8b9a9c0d908bf87e163aaef57cee429fddbc",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/tas_openai_bridge/test_none_authority_refuses.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "c9f250a274be7852833aac110391adc3823a58e7",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/tas_openai_bridge/test_polymath.py",
+      "canonical_blob": null,
+      "parent_blob": "c8bbc4d9a74cffe154f3a386b5c436cf6ac524a0",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/tas_openai_bridge/test_polymath.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "081ed8b3fd354a2b8f561b5167455138f560bd7c",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/tas_openai_bridge/test_receipt_hash_stability.py",
+      "canonical_blob": null,
+      "parent_blob": "6afb10992f4462d30babdb16e224a478ac09d94c",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/tas_openai_bridge/test_receipt_hash_stability.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "883098d25474eebc2ae95e554c71e4fca2f3a685",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/tas_openai_bridge/test_schema_required.py",
+      "canonical_blob": null,
+      "parent_blob": "0a41456179285477dc882df05eac4dbad3cb47ce",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/tas_openai_bridge/test_schema_required.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "a202194e363a234b0446786363bfa868a71aa489",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/tas_openai_bridge/test_trinity_engine.py",
+      "canonical_blob": null,
+      "parent_blob": "7b90d1c2be8f1d03c6eb8c9cdb40e67f00e7c335",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/tas_openai_bridge/test_trinity_engine.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "24aced8c28077bd897ea55f8cc23ecb24debd524",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/tas_openai_bridge/test_unhandled_exception.py",
+      "canonical_blob": null,
+      "parent_blob": "083ae621bae085c7d2e3ba29b7f7ca218a60ee70",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/tas_openai_bridge/test_unhandled_exception.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "8182fee1ac9e35ad7e33c6857c6deeb631faeb00",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_admissibility_daemon.py",
+      "canonical_blob": "ce980825b406729fecd0eb508dbad9c1f3409f64",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_admission_gate.py",
+      "canonical_blob": null,
+      "parent_blob": "4975bef0cb47d1a19f3334bbbdd965a3facad8fc",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_admission_gate.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "29155c922c05e70685f3c6eadae7fb76a76f302e",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_admission_gate_refusal.py",
+      "canonical_blob": "c88d81a5247b0bee3f1ac10c33567751820453b7",
+      "parent_blob": "5d0ca69adde06721f4291a2a731afd4e55455c56",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_admission_gate_refusal.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "1e5b4468766e4369a65926242c88b4ee6ba09237",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_authority_snapshot.py",
+      "canonical_blob": null,
+      "parent_blob": "fe6bbf9d50d2ced7f1e0500f28671b76177af859",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_authority_snapshot.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "e607af91a2f9af19e1ecf49437a163525657107a",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_canonical_vertical_slice_refusal.py",
+      "canonical_blob": null,
+      "parent_blob": "d92314374829fc4994e4615b2c7a86d00408d483",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_canonical_vertical_slice_refusal.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "15ba12e7d85005657bb28b3f1a2b2dec6fc9eb85",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_capability.py",
+      "canonical_blob": null,
+      "parent_blob": "87d844a03527251eb35ef33c4f0cfc746ad00bda",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_capability.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "1339270f4355ad006a77abd844754c7ca0122179",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_codex_fix.py",
+      "canonical_blob": "c568502aa69a16e1f2d9ce5400c2c15ac95e2ada",
+      "parent_blob": "cd19576bc0783e74d62f69ad0314b90e840dfb3f",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_codex_fix.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "2c5ab96eabe846c22ee82c6feed2ded2c774f78e",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_codex_tas_runner_git_injection.py",
+      "canonical_blob": "c10241475df2fce345d6a7aaa87b559f1d64e77b",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_collaboration.py",
+      "canonical_blob": "8ea449d9a985e230dc5edef244b8ac2fab026cc7",
+      "parent_blob": "23f1148227f4286cbe54746888713040a3bb71af",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_collaboration.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "595ffd2934ac6251be6e92e20d62e9a89704b40f",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_conformance_suite.py",
+      "canonical_blob": null,
+      "parent_blob": "a885ac49f896d6eab7833e338c3b539bc03100e7",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_conformance_suite.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "46e19425326c8cbb31fc4d611e08fd34dc45acf3",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_context_snapshot.py",
+      "canonical_blob": null,
+      "parent_blob": "17cbdf07210956152921bf4c30a55eabcd0ce319",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_context_snapshot.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "06c417c695841f86c4b92cc9b9bd3ed00ed07d6b",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_core_admission_import.py",
+      "canonical_blob": null,
+      "parent_blob": "322792de08d0a95c5016946084104adaef2244a9",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_core_admission_import.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "850ab359bfa65776e60504106ea134d9be91cd4c",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_corpus_migration.py",
+      "canonical_blob": null,
+      "parent_blob": "612bfdbc14961d46d6611139da15b6c5930d790f",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_corpus_migration.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "174b079838f8891a111815e0f6c998ac5fc2d47d",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_definition_id.py",
+      "canonical_blob": null,
+      "parent_blob": "dbe2740c65ccaf718a79e3a58daf1f18c36f0a5f",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_definition_id.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "afc694482f32617f3dc74b3246b39700f2076308",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_deployment_profile.py",
+      "canonical_blob": null,
+      "parent_blob": "febf6debe3c687fcfa97c8a3bfd88b0a4a838d63",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_deployment_profile.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "19f83f1b9a4b3fbf63f43db49cfae51ea0c0c64a",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_gene.py",
+      "canonical_blob": null,
+      "parent_blob": "7f81de752401386a5f60608241d1415c7407fde8",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_gene.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "e1aa2b2cd86ab1c99610b76262372d5e769c708e",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_hardened_logos_gatekeeper.py",
+      "canonical_blob": null,
+      "parent_blob": "787becfca0770e942fd6bbb84fe5107c1b70932d",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_hardened_logos_gatekeeper.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "cf7040f63e282fb5b2bafebeb2e5c8ce9d6e48f3",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_higgs_fix.py",
+      "canonical_blob": "d79631c6c0b568fff9c16eb0807423a8abce2476",
+      "parent_blob": "d2283ff7e5873a7e4d25675d5a4e68357365e71b",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_higgs_fix.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "846679f506af801c67287199b5010120d3e8ccfc",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_itl_anchor.py",
+      "canonical_blob": null,
+      "parent_blob": "776d826b298e5ad761dcf01e9ddcc2d1c146537b",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_itl_anchor.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "49af481562341892b3be173130fb29b4c86b503a",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_lineage.py",
+      "canonical_blob": "f1eef4dc2a37295e0c97348285045b5c1c4f72c9",
+      "parent_blob": "0c7c7fcf454f7c9126a8475a0298c751cd524b09",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_lineage.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "0293ea8db7e0bebdc69b094a9587423cb99a2b8b",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_logos_pipeline.py",
+      "canonical_blob": null,
+      "parent_blob": "efacbfb39e21411477dde9f537c4d26d9ce59dfb",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_logos_pipeline.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "eb62dd239a849547cccd933c6d081b473b06eed9",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_mutiny_detector.py",
+      "canonical_blob": "71bcfab0c863c6759e8c5990d6e76bed3322749f",
+      "parent_blob": "9f72247f9fe14524e8557edf8e47189c708d2f12",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_mutiny_detector.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "4311e10d5996ecc31d4688474e533291544444c4",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_negative_witness.py",
+      "canonical_blob": "1496938dd22c5b1ec2a830a0e81fb2f8edc92a5a",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_phoenix_recovery.py",
+      "canonical_blob": null,
+      "parent_blob": "15e7d3baa456a7328d0107dc06ba036297d79349",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_phoenix_recovery.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "944cffd8b13b5050a0be87152c2139f047b6761f",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_reconstruct_commit_lineage.py",
+      "canonical_blob": null,
+      "parent_blob": "664aa93762cb831a3c92c699b7df55e3c3592f7e",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_reconstruct_commit_lineage.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "36014aa116e52faa7a5b115fb17febd6288c79a4",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_refusal_artifact.py",
+      "canonical_blob": null,
+      "parent_blob": "6ded5a62189c67ac6989724969c2737632066b46",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_refusal_artifact.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "31910e4fcb56287833ef90c064a294b2c560a434",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_run_vectors.py",
+      "canonical_blob": "3bae654d9c6c48529123af53644fedc5863398aa",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_sdf_evidence_envelope.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "36c6d0eb3951e06a61a3554a3fccfb24e878be37",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_sdf_registry_performance.py",
+      "canonical_blob": null,
+      "parent_blob": "142e1af2abb6500c10c5895c853da9ebc448907e",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_sdf_registry_performance.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "643ba4a6a6ad2989634602844e62b3c656687d66",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_sdf_tas_interface.py",
+      "canonical_blob": null,
+      "parent_blob": "b4346250d8725cb88c395d121c251eb65dc5d109",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_sdf_tas_interface.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "8bc12dfb8d69efd00f8162f5c74f04bc3ae7d724",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_slotted_value_objects.py",
+      "canonical_blob": null,
+      "parent_blob": "c0a77f9ff647a88afb721dd810820059378ed3c9",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_slotted_value_objects.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "f3b71df627ceb7278be2b46abae8dd279ceb1614",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_sovereign_kernel.py",
+      "canonical_blob": null,
+      "parent_blob": "b54ca6ec651e672599f779362fb6e2c453187812",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_sovereign_kernel.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "4bbef1f2ea7ad931b4184cd295dee4bc38d15369",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_sovereign_runtime.py",
+      "canonical_blob": "175705c394b4c8d5fad37d859fd3778aeea7d63b",
+      "parent_blob": "1b2e4039b436262e054f07f94fb14d2c0af8cfb2",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_sovereign_runtime.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "ed03ace3bd946e7749804b566f93be450f4f8934",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_stability_monitor.py",
+      "canonical_blob": null,
+      "parent_blob": "8fc14147b7b03748146cbb7b7686054e0f03fb0d",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_stability_monitor.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "8b4edeecb350861217fa72fda102fb8b57201511",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_tas0x_agent.py",
+      "canonical_blob": "0bb8a06620300a22f2fcdf7669192c13aaa3c32f",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_tas_boundary.py",
+      "canonical_blob": null,
+      "parent_blob": "3883673b71825b3652ea41951188671ee9913337",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_tas_boundary.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "ae4bd1181fb3957d3edc8680c64daf6c4fd9f9b4",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_tas_conformance_harness.py",
+      "canonical_blob": "c7198a53eef5eccdd865ec42ea76e0a374cfd716",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_tas_crypto_conformance.py",
+      "canonical_blob": "7773b27f10026c60fe9ccbc1962f701e0ad5e7e0",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_tas_epoch_admission.py",
+      "canonical_blob": "b066c252dd6360b1a30589a6e917cbc8ff72abd4",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_tas_financial_state.py",
+      "canonical_blob": "b76996fce3d4625db9f93155c77c132e45c9fe4f",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_tas_hccc.py",
+      "canonical_blob": null,
+      "parent_blob": "265a4211f73a6dc545009e4cfbcd49db0db20d5c",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_tas_hccc.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "91bd437c9050b75bb6d4794078f80cc3661c7ca7",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_tas_phi_merge.py",
+      "canonical_blob": "a0fdf4e37ec575cd37528340367a51137495d9f7",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_tas_v1_merkle_vectors.py",
+      "canonical_blob": "fee41874177a1983ebb41c9af98bdb4b4698aec8",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_tas_v1_signature_vectors.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "f2f759d9c5d2694e7f205eded7f7c32e417f18af",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_transactional_admissibility.py",
+      "canonical_blob": null,
+      "parent_blob": "557163f04bae2ea21d3d590b30abd316a6f44fdf",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_transactional_admissibility.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "1467c22891127232a544a341c77e1c2ed378796c",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_unified_verifier.py",
+      "canonical_blob": "aff840c49f3e10d5084c229dec78969c3d46a5f9",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_universal_verifier.py",
+      "canonical_blob": null,
+      "parent_blob": "da6d6d51678229a101f1fca84180aa60f82e08bc",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_universal_verifier.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "70fd15d4d155ec11058d4c15bce7d4b6946bc01d",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_wakechain.py",
+      "canonical_blob": null,
+      "parent_blob": "d36576369c2ed863499e1a194232aec3f8b8c1e0",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_wakechain.py.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "36c8f6a47a90b047cab4d0e8df5b34215604b965",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "tests/test_wakechain_parent_binding.py",
+      "canonical_blob": "1b0ddcd1e40f207417c95acd1e50bbd242264e63",
+      "parent_blob": null,
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "threshold",
+      "canonical_blob": "346b4cf60e8ed656c3a5ad681dac801238f1bab1",
+      "parent_blob": "95e9997f3e13cc93c3f0c87bd06e66fa00858d98",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "threshold.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "033f4ef8de2f83d739d0ab8e493d2761f8c7674d",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "valid_identity.txt.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "19d16ce9330cbb67c142576d946ee8d2d0eaed89",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "wolfram/TASEthicalCore.wl.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "bbe5d5cf5fb81549401f0d39797249100e0b7f47",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "worm_ledger_mock.json.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "65ff766efb686fba7d0ec34da25b436562425185",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    },
+    {
+      "path": "zenodo_metadata.json.tasmeta.json",
+      "canonical_blob": null,
+      "parent_blob": "510bb527e5a933e8c7cf837575df12f06b070e47",
+      "decision": "REVIEW_REQUIRED_NO_AUTOMATIC_IMPORT"
+    }
+  ]
+}

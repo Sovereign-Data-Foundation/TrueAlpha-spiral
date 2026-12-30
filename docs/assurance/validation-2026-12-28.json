@@ -1,0 +1,25 @@
+{
+  "scope": "local source snapshot, not deployed runtime",
+  "canonical_base": "fee06ae6782e648c4035311f137a18fac5b3bd9c",
+  "baseline": {
+    "passed": 292,
+    "failed": 1,
+    "subtests_passed": 1128,
+    "failure": "Unix socket creation prohibited by execution environment"
+  },
+  "containment_suite": {
+    "passed": 12,
+    "failed": 0
+  },
+  "legacy_full_suite_with_containment": {
+    "passed": 254,
+    "failed": 51,
+    "subtests_passed": 1128,
+    "interpretation": "50 legacy contract failures under unconditional freeze plus one environment socket failure; not green"
+  },
+  "ast_inventory": "PASS",
+  "runtime_assurance": "NOT_ESTABLISHED",
+  "merge_readiness": "BLOCKED",
+  "remote_deletions": 0,
+  "history_rewrites": 0
+}

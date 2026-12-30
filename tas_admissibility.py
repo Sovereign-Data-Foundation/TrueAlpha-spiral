@@ -33,6 +33,8 @@ This enforces the spiral invariant:
 
 from __future__ import annotations
 
+from protected_execution import require_protected_execution
+
 import hashlib
 import json
 import math
@@ -199,6 +201,7 @@ def admit_or_refuse(
     AdmissionReceipt  — if ΔS ≠ 0 (transition was admitted).
     RefusalReceipt    — if ΔS = 0  (transition was refused).
     """
+    require_protected_execution()
     normalized_proposal = _json_value(proposal)
     normalized_claim = _json_value(envelope.claim)
     proposal_hash = _domain_hash(
@@ -297,3 +300,4 @@ def admit_or_refuse(
             verdict=verdict,
             lineage_evidence_hash=lineage_hash,
         )
+

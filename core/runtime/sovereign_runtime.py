@@ -2,6 +2,9 @@
 
 from __future__ import annotations
 
+from protected_execution import require_protected_execution
+
+import copy
 import hashlib
 import json
 from dataclasses import dataclass
@@ -136,6 +139,7 @@ class WakeChain:
         gene.constitutional_completeness_check()
 
         if gene.decision == "ADMITTED":
+            require_protected_execution()
             if gene.parent != self._state_head_hash:
                 raise SovereignStructuralViolation(
                     f"State linkage discontinuity: expected parent {self._state_head_hash}, "
@@ -168,11 +172,17 @@ class SovereignRuntime:
     ) -> None:
         self.verifier_public_key = verifier_public_key
         self.runtime_private_key = runtime_private_key
-        self.state = genesis_state if genesis_state is not None else {"value": 0}
+        self._state = copy.deepcopy(genesis_state) if genesis_state is not None else {"value": 0}
         self.wake_chain = WakeChain()
+
+    @property
+    def state(self) -> dict[str, Any]:
+        """Detached diagnostic snapshot; no caller write-through."""
+        return copy.deepcopy(self._state)
 
     def execute_action(self, obj: AdmissibilityObject) -> dict[str, Any]:
         """Verify the admissibility object, update the WakeChain, and execute state transition."""
+        require_protected_execution()
         is_signature_valid = False
         if obj.signature:
             try:
@@ -285,3 +295,4 @@ class SovereignRuntime:
                     "signature": signature.hex(),
                 },
             }
+

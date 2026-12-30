@@ -1,0 +1,1646 @@
+{
+  "assurance": "SOURCE_INVENTORY_NOT_COMPLETE_MEDIATION_PROOF",
+  "base": "fee06ae6782e648c4035311f137a18fac5b3bd9c",
+  "sources": {
+    "admission_gate.py": {
+      "sha256": "e1b01c3364e3edc167f49e233bcce2b503066dec01a38cd16a7212ed09fb92f9",
+      "writer_candidates": [
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 158
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 161
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 224
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 334
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 357
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 364
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 380
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 381
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 382
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 470
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 471
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 472
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 473
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 474
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 475
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 476
+        }
+      ]
+    },
+    "code_review.py": {
+      "sha256": "998a02d5007b56267750797738da4dbb19101d2f1862c1c2f0a704ea6112f0d7",
+      "writer_candidates": []
+    },
+    "codex_tas_runner.py": {
+      "sha256": "beae456226841417445e37b17552731cc1a480b78111e7c0bd10e820befc67f7",
+      "writer_candidates": [
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 11
+        },
+        {
+          "kind": "result.append",
+          "line": 69
+        },
+        {
+          "kind": "cmd_tokens.append",
+          "line": 179
+        }
+      ]
+    },
+    "context_snapshot.py": {
+      "sha256": "68e04883711976fb969ed4abeb87ce7f91c20112faeedef0ccad3d317b394ec2",
+      "writer_candidates": [
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 39
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 387
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 388
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 401
+        }
+      ]
+    },
+    "core/__init__.py": {
+      "sha256": "aae3ef8e0e66db8ff6fce00ba8194ec34a69f1a424cb52646ce3520caacfb12c",
+      "writer_candidates": []
+    },
+    "core/gene.py": {
+      "sha256": "064c361f413f38471fb1a6f281e1ed18e74bee0e1a0a61dccd8b796d771a589f",
+      "writer_candidates": []
+    },
+    "core/geometry/topology.py": {
+      "sha256": "ad8bc9026298d1440e90d873728d6bd393fe10d00ed40a2bde3037fc5305e583",
+      "writer_candidates": []
+    },
+    "core/negative_witness.py": {
+      "sha256": "284ee03dcf89951a1e8d541122ea29a0659629676313300184421ad525cf3658",
+      "writer_candidates": [
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 97
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 98
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 99
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 128
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 129
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 138
+        }
+      ]
+    },
+    "core/runtime/__init__.py": {
+      "sha256": "d7f95a7a00c213fed4ed14279db814576699d8fbcca1255bce4bf08bd132224b",
+      "writer_candidates": []
+    },
+    "core/runtime/sovereign_runtime.py": {
+      "sha256": "d957b0c017ba6b96bc5cf210986e5e0636b972b5eebffbdf41804d382fa48ce1",
+      "writer_candidates": [
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 123
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 124
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 125
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 126
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 127
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 156
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 173
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 174
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 175
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 176
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 149
+        },
+        {
+          "kind": "self.evidence_history.append",
+          "line": 151
+        },
+        {
+          "kind": "self.state_history.append",
+          "line": 148
+        },
+        {
+          "kind": "failed_checks.append",
+          "line": 198
+        },
+        {
+          "kind": "failed_checks.append",
+          "line": 200
+        },
+        {
+          "kind": "failed_checks.append",
+          "line": 202
+        },
+        {
+          "kind": "self.wake_chain.append",
+          "line": 234
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 237
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 239
+        },
+        {
+          "kind": "self.wake_chain.append",
+          "line": 274
+        }
+      ]
+    },
+    "core/runtime/unified_verifier.py": {
+      "sha256": "a16e34d6e133244dca400dbaee2762a2c8ee5782694c69a15aab0d22035b739b",
+      "writer_candidates": []
+    },
+    "core/wakechain.py": {
+      "sha256": "c3d3a777b87b6077e65d3285af99317752759b5df0d5ded99b6bb69bc8c304c5",
+      "writer_candidates": [
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 150
+        },
+        {
+          "kind": "self._links.append",
+          "line": 200
+        }
+      ]
+    },
+    "create_genesis_seal.py": {
+      "sha256": "92e74929e1564f7a83f41c9bd4e5c8dc88f3f11891dd9ab8fd773761d6862d6f",
+      "writer_candidates": []
+    },
+    "demo_shadow_scan.py": {
+      "sha256": "c43a4d58119681c0e138daf18634e25917a4e20d8828ea6bafa87b1128f68b4e",
+      "writer_candidates": []
+    },
+    "demo_tas.py": {
+      "sha256": "7f0943e6eb7177d1bc1fc425a819f271505f8016071e181c13e4022b0c270b7e",
+      "writer_candidates": [
+        {
+          "kind": "sys.path.append",
+          "line": 7
+        }
+      ]
+    },
+    "find_nonce.py": {
+      "sha256": "ef5faaa1c92678c378b5435bdad8656aa7c49ceb8c3e771c109af0bd85500320",
+      "writer_candidates": [
+        {
+          "kind": "h.update",
+          "line": 30
+        }
+      ]
+    },
+    "format.py": {
+      "sha256": "187f5303f5aff0ac9e152a813e24555f81bcfca2f5241b83d0920bbfafe6e6a4",
+      "writer_candidates": [
+        {
+          "kind": "out_lines.append",
+          "line": 8
+        }
+      ]
+    },
+    "production_runtime.py": {
+      "sha256": "e9667196284a5007951760cc53c1eba53f248fdbc807b92292fd994a9029384b",
+      "writer_candidates": [
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 37
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 38
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 39
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 40
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 106
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 107
+        }
+      ]
+    },
+    "protected_execution.py": {
+      "sha256": "ebb1cde2e4a0b692e1105270b99db3718ea3918a8fc31ab7cd1e09232022f207",
+      "writer_candidates": []
+    },
+    "run_vectors.py": {
+      "sha256": "ad481055c48c7c0ff6cf5670a4803df4d623711398b28bf69a332bcf543b6b27",
+      "writer_candidates": [
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 104
+        },
+        {
+          "kind": "shares.append",
+          "line": 61
+        },
+        {
+          "kind": "counts.append",
+          "line": 134
+        }
+      ]
+    },
+    "scripts/check_protected_writers.py": {
+      "sha256": "575bbe7e5a74af48b1c56870f1abeed2c61de7c48ed1514b7ef5a26196652b29",
+      "writer_candidates": [
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 62
+        },
+        {
+          "kind": "errors.append",
+          "line": 85
+        },
+        {
+          "kind": "errors.append",
+          "line": 89
+        },
+        {
+          "kind": "errors.append",
+          "line": 92
+        },
+        {
+          "kind": "errors.append",
+          "line": 95
+        },
+        {
+          "kind": "errors.append",
+          "line": 71
+        },
+        {
+          "kind": "errors.append",
+          "line": 77
+        },
+        {
+          "kind": "errors.append",
+          "line": 82
+        },
+        {
+          "kind": "sinks.append",
+          "line": 57
+        },
+        {
+          "kind": "sinks.append",
+          "line": 61
+        }
+      ]
+    },
+    "scripts/itl_anchor.py": {
+      "sha256": "315e5e93604784f0f629f9782cc7faa812b4bc1947282a13073c67555679081b",
+      "writer_candidates": [
+        {
+          "kind": "h.update",
+          "line": 7
+        }
+      ]
+    },
+    "scripts/pr_preflight.py": {
+      "sha256": "9044d2931da17ef70997788aaa0eebbc65cc1e1a50f3f645eb531fd65ee9b307",
+      "writer_candidates": []
+    },
+    "sdf_admissibility_daemon.py": {
+      "sha256": "335d212d998f86291892f0511af3e2aad370ffe5374e4c9139c921284536b3df",
+      "writer_candidates": [
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 34
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 111
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 194
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 195
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 196
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 197
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 198
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 199
+        },
+        {
+          "kind": "connection.execute",
+          "line": 113
+        },
+        {
+          "kind": "connection.executescript",
+          "line": 114
+        },
+        {
+          "kind": "failures.append",
+          "line": 239
+        },
+        {
+          "kind": "failures.append",
+          "line": 308
+        },
+        {
+          "kind": "failures.append",
+          "line": 315
+        },
+        {
+          "kind": "connection.execute",
+          "line": 141
+        },
+        {
+          "kind": "connection.execute",
+          "line": 153
+        },
+        {
+          "kind": "connection.execute",
+          "line": 156
+        },
+        {
+          "kind": "connection.execute",
+          "line": 158
+        },
+        {
+          "kind": "connection.execute",
+          "line": 166
+        },
+        {
+          "kind": "connection.execute",
+          "line": 167
+        },
+        {
+          "kind": "failures.append",
+          "line": 293
+        },
+        {
+          "kind": "failures.append",
+          "line": 295
+        },
+        {
+          "kind": "connection.execute",
+          "line": 146
+        },
+        {
+          "kind": "connection.execute",
+          "line": 162
+        },
+        {
+          "kind": "connection.execute",
+          "line": 142
+        },
+        {
+          "kind": "connection.execute",
+          "line": 148
+        }
+      ]
+    },
+    "sdf_evidence_envelope.py": {
+      "sha256": "f754462637e8fc613c4f3dcb7d8ffbe92a18845cacd2f1fffc0ee8fdac69dfb1",
+      "writer_candidates": [
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 306
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 316
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 322
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 328
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 334
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 340
+        }
+      ]
+    },
+    "tas-recursion-conversion/tas_governance/core/invariants/sovereign_innovation.py": {
+      "sha256": "aad8643a09a3571d8b143a39621ef03af504264ba901a1b8f905ee847fa30272",
+      "writer_candidates": [
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 10
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 11
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 12
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 13
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 26
+        },
+        {
+          "kind": "self.chain.append",
+          "line": 33
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 94
+        },
+        {
+          "kind": "self.chain.append",
+          "line": 118
+        },
+        {
+          "kind": "self.refusals.append",
+          "line": 81
+        },
+        {
+          "kind": "self.chain.append",
+          "line": 84
+        },
+        {
+          "kind": "self.refusals.append",
+          "line": 106
+        },
+        {
+          "kind": "self.chain.append",
+          "line": 109
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 172
+        },
+        {
+          "kind": "ancestors.append",
+          "line": 145
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 171
+        },
+        {
+          "kind": "ancestors.append",
+          "line": 159
+        }
+      ]
+    },
+    "tas0x/__init__.py": {
+      "sha256": "fc9e13365f3da53282c19d2c4175c1bad2003d2a8543ba55f112cc053207e213",
+      "writer_candidates": []
+    },
+    "tas0x/agent.py": {
+      "sha256": "ab8621b296fdf0f23a39a3cf00fafcceb8549ab18f4752bb35ec3aaeaf95bd5e",
+      "writer_candidates": [
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 120
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 121
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 129
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 130
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 243
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 244
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 245
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 246
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 247
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 250
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 251
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 252
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 253
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 254
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 255
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 256
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 257
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 258
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 259
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 260
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 615
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 666
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 667
+        },
+        {
+          "kind": "self._witness.append",
+          "line": 665
+        },
+        {
+          "kind": "binding.commit",
+          "line": 549
+        },
+        {
+          "kind": "self._witness_sink_errors.append",
+          "line": 672
+        }
+      ]
+    },
+    "tas_admissibility.py": {
+      "sha256": "797937e87c688f2cd42c36f9351ebb46eddb6f7a21870f1466927c70a701dd0e",
+      "writer_candidates": [
+        {
+          "kind": "apply_transition",
+          "line": 253
+        }
+      ]
+    },
+    "tas_cite_cli.py": {
+      "sha256": "30635b2aec87feb4f6f8570c2e5426b0162db17ae36371c418c3785bc1cc6c7e",
+      "writer_candidates": []
+    },
+    "tas_cli.py": {
+      "sha256": "219c75041589a7df9b05ae5cb963c392ef926cd4f51183928f1c7f36729f5755",
+      "writer_candidates": [
+        {
+          "kind": "sys.path.append",
+          "line": 6
+        },
+        {
+          "kind": "sys.path.append",
+          "line": 7
+        }
+      ]
+    },
+    "tas_conformance_harness.py": {
+      "sha256": "f6859c17320b5ab14e134b6558d8e35cc253b0cfae62197625a8a8f89ed68742",
+      "writer_candidates": [
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 172
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 400
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 401
+        },
+        {
+          "kind": "connection.execute",
+          "line": 370
+        },
+        {
+          "kind": "connection.execute",
+          "line": 371
+        },
+        {
+          "kind": "connection.execute",
+          "line": 373
+        },
+        {
+          "kind": "connection.execute",
+          "line": 374
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 403
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 404
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 406
+        },
+        {
+          "kind": "connection.execute",
+          "line": 424
+        },
+        {
+          "kind": "connection.execute",
+          "line": 436
+        },
+        {
+          "kind": "connection.execute",
+          "line": 438
+        },
+        {
+          "kind": "connection.execute",
+          "line": 441
+        },
+        {
+          "kind": "connection.execute",
+          "line": 445
+        },
+        {
+          "kind": "connection.execute",
+          "line": 430
+        },
+        {
+          "kind": "connection.execute",
+          "line": 425
+        },
+        {
+          "kind": "connection.execute",
+          "line": 432
+        },
+        {
+          "kind": "connection.execute",
+          "line": 427
+        }
+      ]
+    },
+    "tas_epoch_admission.py": {
+      "sha256": "53047e4a2495688bad675196ca2994ec287c5abb08d7c09415e249200b387462",
+      "writer_candidates": []
+    },
+    "tas_financial_state.py": {
+      "sha256": "13919f76fef7e946a88c5c50237ebac7a3a193e7aa49932e93c17a8da1dcf7ea",
+      "writer_candidates": [
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 187
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 188
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 191
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 192
+        },
+        {
+          "kind": "(escrow if shares[i].contested else settled).append",
+          "line": 118
+        },
+        {
+          "kind": "db.execute",
+          "line": 229
+        },
+        {
+          "kind": "db.execute",
+          "line": 230
+        },
+        {
+          "kind": "db.execute",
+          "line": 196
+        },
+        {
+          "kind": "db.execute",
+          "line": 280
+        },
+        {
+          "kind": "db.execute",
+          "line": 352
+        },
+        {
+          "kind": "db.execute",
+          "line": 374
+        },
+        {
+          "kind": "db.execute",
+          "line": 198
+        },
+        {
+          "kind": "db.execute",
+          "line": 201
+        },
+        {
+          "kind": "db.execute",
+          "line": 206
+        },
+        {
+          "kind": "db.execute",
+          "line": 210
+        },
+        {
+          "kind": "db.execute",
+          "line": 213
+        },
+        {
+          "kind": "db.commit",
+          "line": 222
+        },
+        {
+          "kind": "db.execute",
+          "line": 234
+        },
+        {
+          "kind": "db.execute",
+          "line": 285
+        },
+        {
+          "kind": "db.executemany",
+          "line": 287
+        },
+        {
+          "kind": "db.execute",
+          "line": 290
+        },
+        {
+          "kind": "db.commit",
+          "line": 292
+        },
+        {
+          "kind": "db.execute",
+          "line": 299
+        },
+        {
+          "kind": "db.execute",
+          "line": 323
+        },
+        {
+          "kind": "slices.append",
+          "line": 338
+        },
+        {
+          "kind": "db.commit",
+          "line": 356
+        },
+        {
+          "kind": "db.execute",
+          "line": 407
+        },
+        {
+          "kind": "db.execute",
+          "line": 409
+        },
+        {
+          "kind": "db.execute",
+          "line": 421
+        },
+        {
+          "kind": "db.commit",
+          "line": 423
+        },
+        {
+          "kind": "db.execute",
+          "line": 218
+        },
+        {
+          "kind": "db.execute",
+          "line": 216
+        },
+        {
+          "kind": "db.execute",
+          "line": 283
+        },
+        {
+          "kind": "db.execute",
+          "line": 379
+        },
+        {
+          "kind": "db.execute",
+          "line": 385
+        },
+        {
+          "kind": "db.execute",
+          "line": 311
+        },
+        {
+          "kind": "db.execute",
+          "line": 194
+        }
+      ]
+    },
+    "tas_hccc.py": {
+      "sha256": "f5c38284bea7ec7099d8db0a62716f1920dac72361868e038ea3582f2877b6b4",
+      "writer_candidates": [
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 80
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 81
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 82
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 145
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 146
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 148
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 149
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 170
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 52
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 53
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 56
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 57
+        },
+        {
+          "kind": "self.cells.append",
+          "line": 152
+        }
+      ]
+    },
+    "tas_phi_merge.py": {
+      "sha256": "bfa8929b2fcf078075e4da9d416b619c03754b7a44bdae3ad82210ca01cd4563",
+      "writer_candidates": [
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 185
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 153
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 135
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 181
+        }
+      ]
+    },
+    "tas_pythonetics/src/core/__init__.py": {
+      "sha256": "aae3ef8e0e66db8ff6fce00ba8194ec34a69f1a424cb52646ce3520caacfb12c",
+      "writer_candidates": []
+    },
+    "tas_pythonetics/src/core/physics/tasw_hamiltonian.py": {
+      "sha256": "3c8f3f0161ceb75b79aca0eb1f5f1b385934f4614a23cc04ba9ed60c23a37f79",
+      "writer_candidates": []
+    },
+    "tas_pythonetics/src/core/runtime/__init__.py": {
+      "sha256": "d7f95a7a00c213fed4ed14279db814576699d8fbcca1255bce4bf08bd132224b",
+      "writer_candidates": []
+    },
+    "tas_pythonetics/src/core/runtime/sovereign_runtime.py": {
+      "sha256": "d957b0c017ba6b96bc5cf210986e5e0636b972b5eebffbdf41804d382fa48ce1",
+      "writer_candidates": [
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 123
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 124
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 125
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 126
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 127
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 156
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 173
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 174
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 175
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 176
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 149
+        },
+        {
+          "kind": "self.evidence_history.append",
+          "line": 151
+        },
+        {
+          "kind": "self.state_history.append",
+          "line": 148
+        },
+        {
+          "kind": "failed_checks.append",
+          "line": 198
+        },
+        {
+          "kind": "failed_checks.append",
+          "line": 200
+        },
+        {
+          "kind": "failed_checks.append",
+          "line": 202
+        },
+        {
+          "kind": "self.wake_chain.append",
+          "line": 234
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 237
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 239
+        },
+        {
+          "kind": "self.wake_chain.append",
+          "line": 274
+        }
+      ]
+    },
+    "tas_pythonetics/src/core/runtime/unified_verifier.py": {
+      "sha256": "a16e34d6e133244dca400dbaee2762a2c8ee5782694c69a15aab0d22035b739b",
+      "writer_candidates": []
+    },
+    "tas_pythonetics/src/core/sensing/mutiny_detector.py": {
+      "sha256": "e46cef196703e8cc8e3b6c0c89d982ff585c5dcd9d850fddc75e564e3f495fdc",
+      "writer_candidates": [
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 49
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 50
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 51
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 52
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 54
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 55
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 121
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 166
+        }
+      ]
+    },
+    "tas_pythonetics/src/tas_pythonetics/__init__.py": {
+      "sha256": "9de5ab952bbd765542c29ad4be29d95734c32d63a2609a795bb581512a16af75",
+      "writer_candidates": []
+    },
+    "tas_pythonetics/src/tas_pythonetics/citation.py": {
+      "sha256": "b158092168b7f95629a5e4bfe414e9b2b67cff084d9ecb41afda66717caaa7da",
+      "writer_candidates": []
+    },
+    "tas_pythonetics/src/tas_pythonetics/context_binding.py": {
+      "sha256": "ea0330918666866cbae30f2573912236051f15dceaa42ac83df31faf9b9fab6b",
+      "writer_candidates": []
+    },
+    "tas_pythonetics/src/tas_pythonetics/drift_detection.py": {
+      "sha256": "c58f55e8ff4461d32042e0bf713f46a5149847a0d06fb75e95e5a4053f908bb4",
+      "writer_candidates": []
+    },
+    "tas_pythonetics/src/tas_pythonetics/ethics.py": {
+      "sha256": "943cfbc0ba9312337a86b756fc4e85fb867281b192ed50bb7146c63c68776c93",
+      "writer_candidates": []
+    },
+    "tas_pythonetics/src/tas_pythonetics/git_safety.py": {
+      "sha256": "480f9ff97606339c0b5c63583c4c5028124a27949547fb4aaa90e40b66f25215",
+      "writer_candidates": [
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 14
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 66
+        }
+      ]
+    },
+    "tas_pythonetics/src/tas_pythonetics/lineage_security.py": {
+      "sha256": "5df001af69bfe3e0059b1d9f92c4c6651c023429730dde953a90e27ff5144f5e",
+      "writer_candidates": [
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 21
+        }
+      ]
+    },
+    "tas_pythonetics/src/tas_pythonetics/logit_runtime.py": {
+      "sha256": "4c23dcd89c3c79215f5444a9054e1f6217fcb273e87e97cddfed9385c0897246",
+      "writer_candidates": [
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 47
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 48
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 49
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 108
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 90
+        }
+      ]
+    },
+    "tas_pythonetics/src/tas_pythonetics/organic_mechanics.py": {
+      "sha256": "185cbd5525d4a21c290cb641293bc3fc09d2298430fabe311760f0512af35445",
+      "writer_candidates": [
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 48
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 49
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 50
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 51
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 52
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 53
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 84
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 85
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 86
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 91
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 102
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 103
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 108
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 109
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 110
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 111
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 138
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 139
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 140
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 141
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 160
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 161
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 172
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 240
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 241
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 242
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 243
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 244
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 249
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 293
+        },
+        {
+          "kind": "seq.append",
+          "line": 26
+        },
+        {
+          "kind": "self._snapshots.append",
+          "line": 171
+        },
+        {
+          "kind": "self._entries.append",
+          "line": 248
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 251
+        },
+        {
+          "kind": "self._valid_tokens.append",
+          "line": 301
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 253
+        }
+      ]
+    },
+    "tas_pythonetics/src/tas_pythonetics/paradata.py": {
+      "sha256": "b15139e6243d0f68bc32aae4005ff3839453ffb84ddb38641020e007150a6436",
+      "writer_candidates": [
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 23
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 24
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 25
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 26
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 27
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 28
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 31
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 32
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 33
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 56
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 57
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 81
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 82
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 91
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 144
+        },
+        {
+          "kind": "self.trail.append",
+          "line": 90
+        },
+        {
+          "kind": "self.paradoxes.append",
+          "line": 174
+        }
+      ]
+    },
+    "tas_pythonetics/src/tas_pythonetics/recursion.py": {
+      "sha256": "998d16c66da6a8104e28132d2e04ae959a4d363d953b6badc6464c980af26501",
+      "writer_candidates": [
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 5
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 6
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 7
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 22
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 26
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 27
+        },
+        {
+          "kind": "self.history.append",
+          "line": 21
+        }
+      ]
+    },
+    "tas_pythonetics/src/tas_pythonetics/replit_connector.py": {
+      "sha256": "686f6c976b90cf855bdc047ef4db2486d230cc20ffc421230d6fe7f62416f8bd",
+      "writer_candidates": [
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 94
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 95
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 96
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 163
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 173
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 55
+        }
+      ]
+    },
+    "tas_pythonetics/src/tas_pythonetics/sentient_lock.py": {
+      "sha256": "44e79a0cad9c70e18399a51eda4e81aeb0bafc6f76bdfba59ee4bcffcf95ad0b",
+      "writer_candidates": []
+    },
+    "tas_pythonetics/src/tas_pythonetics/tas_processor.py": {
+      "sha256": "4b3fd3d19fcbd68f972d799cb215da5a7dcde5c5ed6763e98bddd9f7e8f548fc",
+      "writer_candidates": [
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 19
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 20
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 28
+        }
+      ]
+    },
+    "tas_pythonetics/src/tas_pythonetics/tas_pythonetics.py": {
+      "sha256": "42f5e47edec52e5a08f9af9f7f9321047c9ba19f4bcaef9b390fdb16bbefae1d",
+      "writer_candidates": []
+    },
+    "tas_pythonetics/tas_cuda_engine/setup.py": {
+      "sha256": "aedafc4f48569f228c2b8add0234894172456ca6c8763009fc01e74b9104beaf",
+      "writer_candidates": []
+    },
+    "tas_tools/tas_genome_anchor.py": {
+      "sha256": "14954914f285f6fbff3550e4c4e854ef6b943998b10c946459f22595acbefc66",
+      "writer_candidates": [
+        {
+          "kind": "lineage_ids.append",
+          "line": 32
+        }
+      ]
+    },
+    "tas_tools/tas_sequencer.py": {
+      "sha256": "e9b5e5c39072ddfae8b2730166a25930e50eb505304a75d0995177d87dd1cce6",
+      "writer_candidates": [
+        {
+          "kind": "sha256.update",
+          "line": 27
+        }
+      ]
+    },
+    "tas_tools/tas_shadow_scan.py": {
+      "sha256": "168fed4486fc5882cb1b0ec5d7b17d5be20738b4977d6f53eff1d043a990743e",
+      "writer_candidates": [
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 44
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 84
+        },
+        {
+          "kind": "sha256.update",
+          "line": 25
+        },
+        {
+          "kind": "report['noise'].append",
+          "line": 85
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 74
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 77
+        },
+        {
+          "kind": "attribute_or_subscript_write",
+          "line": 81
+        },
+        {
+          "kind": "report['living_braid'].append",
+          "line": 75
+        },
+        {
+          "kind": "report['noise'].append",
+          "line": 78
+        },
+        {
+          "kind": "report['noise'].append",
+          "line": 82
+        }
+      ]
+    }
+  }
+}
